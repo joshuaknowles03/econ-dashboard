@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: "*/30 13-21 * * 1-5"   # every 30 minutes, 13:00 to 21:30 UTC, Monday to Friday (US trading hours)
   workflow_dispatch: {}
+  push:                      # also runs when the scripts or settings change
+    branches: [main]
+    paths:
+      - "scripts/**"
+      - ".github/workflows/**"
 
 permissions:
   contents: write

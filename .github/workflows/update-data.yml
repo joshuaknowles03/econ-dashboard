@@ -3,7 +3,13 @@ name: Update economic data
 on:
   schedule:
     - cron: "15 21 * * *"   # every day at 21:15 UTC (about 10 am in New Zealand)
-  workflow_dispatch: {}      # adds a "Run workflow" button
+  workflow_dispatch: {}
+  push:                      # also runs when the scripts or settings change
+    branches: [main]
+    paths:
+      - "scripts/**"
+      - "manual.json"
+      - ".github/workflows/**"      # adds a "Run workflow" button
 
 permissions:
   contents: write
