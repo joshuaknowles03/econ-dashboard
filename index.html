@@ -8,11 +8,11 @@
 <style>
 :root {
   --bg: #fbfaf7; --panel: #ffffff; --fg: #1f1e1c; --muted: #6b6862; --line: #e4e1da; --grid: #eeebe5; --ref: #b9b4aa;
-  --c0: #2a6fdb; --c1: #d9731c; --c2: #1d9a84; --up: #1b8a4b; --down: #c23b30; --warn: #a86400;
+  --c0: #2a6fdb; --c1: #d9731c; --c2: #1d9a84; --c3: #7a5bc7; --k0: #2a6fdb; --k1: #d9731c; --k2: #1d9a84; --k3: #c23b6e; --k4: #7a5bc7; --k5: #8a7a2a; --up: #1b8a4b; --down: #c23b30; --warn: #a86400;
 }
 @media (prefers-color-scheme: dark) {
   :root { --bg: #1a1918; --panel: #242321; --fg: #ecebe8; --muted: #a29f98; --line: #3a3835; --grid: #302e2b; --ref: #6c6862;
-    --c0: #6aa1ff; --c1: #f0954a; --c2: #3cc4a8; --up: #4cc57f; --down: #f07468; --warn: #e0a64a; }
+    --c0: #6aa1ff; --c1: #f0954a; --c2: #3cc4a8; --c3: #b39bf0; --k0: #6aa1ff; --k1: #f0954a; --k2: #3cc4a8; --k3: #f07aa6; --k4: #b39bf0; --k5: #d6c46a; --up: #4cc57f; --down: #f07468; --warn: #e0a64a; }
 }
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--bg); color: var(--fg); font: 15px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; }
@@ -71,9 +71,18 @@ li { margin: 4px 0; }
   <div class="grid" id="cards"></div>
 
   <h2>Each country over time</h2>
-  <p class="sub">Monthly since January 2023, all on the same scale. Hover or tap a chart to read a month.</p>
-  <div class="legend"><span><span class="key" style="background:var(--c0)"></span>Inflation (annual)</span><span><span class="key" style="background:var(--c1)"></span>Policy rate</span><span><span class="key" style="background:var(--c2)"></span>Unemployment</span></div>
+  <p class="sub">Monthly since January 2023. The three indicators share one scale; the dashed ETF line uses its own scale on the right, so compare its direction, not its height. Hover or tap a chart to read a month.</p>
+  <div class="legend"><span><span class="key" style="background:var(--c0)"></span>Inflation (annual)</span><span><span class="key" style="background:var(--c1)"></span>Policy rate</span><span><span class="key" style="background:var(--c2)"></span>Unemployment</span><span><span class="key" style="background:var(--c3)"></span>Market ETF price, dashed (right axis, US$)</span></div>
   <div class="grid" id="hist"></div>
+
+  <h2>10-year bond yields and the yield curve</h2>
+  <p class="sub">The 10-year yield is the monthly average yield on each government's 10-year bonds. The curve is the 10-year yield minus the 3-month rate; below zero means the curve is inverted, which has often come before a recession. The UK has no 3-month series here, so its Bank Rate stands in.</p>
+  <div class="legend" id="ylegend"></div>
+  <div class="grid">
+    <section class="card"><h3>10-year yield</h3><div class="chart" id="y10"></div></section>
+    <section class="card"><h3>Yield curve: 10-year minus 3-month</h3><div class="chart" id="curve"></div></section>
+  </div>
+  <div class="tablewrap" style="margin-top:12px"><table><thead><tr><th>Country</th><th>10-year</th><th>Short rate</th><th>Curve</th><th>Month</th></tr></thead><tbody id="ytab"></tbody></table></div>
 
   <h2>Policy rate against inflation</h2>
   <p class="sub">The gap is the real policy rate: the policy rate minus the latest annual inflation. Positive means policy is tighter than inflation.</p>
@@ -90,6 +99,7 @@ li { margin: 4px 0; }
       <li>Policy rates: the Bank for International Settlements' central bank policy rate series. The US figure is the midpoint of the Fed's target range. France uses the European Central Bank's deposit rate, which covers the whole euro area. China uses the 1-year Loan Prime Rate.</li>
       <li>Unemployment: OECD monthly harmonised rates, seasonally adjusted. These can differ a little from national headline figures, for example France's quarterly INSEE figure. China's surveyed urban rate is kept by hand and has no chart.</li>
       <li>The indicator data refreshes once a day. A figure only changes when the source publishes a new month, which for most countries is a few weeks after the month ends.</li>
+      <li>Bond yields and 3-month rates: OECD financial market data, monthly averages. A month appears a few weeks after it ends, and the latest month can be an estimate.</li>
       <li>ETF prices come from Yahoo Finance's public feed, with Stooq as a backup. Neither is an official exchange feed, and either can change without notice.</li>
     </ul>
   </details>
@@ -124,16 +134,16 @@ li { margin: 4px 0; }
   }
 
   // ---------- indicators ----------
-  fetch('data.json' + bust).then((r) => r.json()).then(drawData).catch((e) => {
+  const pricesP = fetch('prices.json' + bust).then((r) => r.json()).catch((e) => { console.error(e); return null; });
+  pricesP.then((p) => { if (p) drawPrices(p); else document.getElementById('etfs').textContent = 'Could not load ETF prices.'; });
+  Promise.all([fetch('data.json' + bust).then((r) => r.json()), pricesP]).then(([d, p]) => drawData(d, p)).catch((e) => {
     document.getElementById('lede').textContent = 'Could not load the indicator data.';
     console.error(e);
   });
-  fetch('prices.json' + bust).then((r) => r.json()).then(drawPrices).catch((e) => {
-    document.getElementById('etfs').textContent = 'Could not load ETF prices.';
-    console.error(e);
-  });
 
-  function drawData(data) {
+  function drawData(data, prices) {
+    const etfBy = {};
+    ((prices && prices.quotes) || []).forEach((q) => { etfBy[q.country] = q; });
     const latest = {};
     (data.latest || []).forEach((r) => { latest[r.country + '|' + r.indicator] = r; });
     const status = data.status || [];
@@ -190,7 +200,7 @@ li { margin: 4px 0; }
     });
 
     // history charts
-    const all = (data.history || []).filter((r) => r.value != null);
+    const all = (data.history || []).filter((r) => r.value != null && IND.some(([k]) => k === r.indicator));
     const host = document.getElementById('hist');
     host.replaceChildren();
     const lo = Math.min(0, d3.min(all, (r) => r.value) || 0), hi = d3.max(all, (r) => r.value) || 5;
@@ -201,15 +211,17 @@ li { margin: 4px 0; }
       const ch = el('div', 'chart'); card.appendChild(ch);
       if (GAPS[c]) card.appendChild(el('p', 'small', GAPS[c]));
       host.appendChild(card);
-      drawHist(ch, c, all.filter((r) => r.country === c), lo, hi);
+      drawHist(ch, c, all.filter((r) => r.country === c), lo, hi, etfBy[c]);
     });
 
+    drawYields(data, latest);
     drawGap(document.getElementById('gap'), rr);
     drawEstimates(data.estimates || []);
   }
 
-  function drawHist(node, country, rows, lo, hi) {
-    const W = node.clientWidth || 400, H = 220, m = { t: 10, r: 12, b: 24, l: 34 };
+  function drawHist(node, country, rows, lo, hi, etf) {
+    const em = (etf && etf.monthly) || [];
+    const W = node.clientWidth || 400, H = 220, m = { t: 10, r: em.length ? 44 : 12, b: 24, l: 34 };
     const x = d3.scaleUtc().domain([parseMonth('2023-01'), d3.utcMonth.floor(new Date())]).range([m.l, W - m.r]);
     const y = d3.scaleLinear().domain([Math.floor(lo), Math.ceil(hi)]).nice().range([H - m.b, m.t]);
     const svg = d3.select(node).append('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('height', H)
@@ -234,6 +246,15 @@ li { margin: 4px 0; }
       if (seg.length === 1) svg.append('circle').attr('cx', x(seg[0].t)).attr('cy', y(seg[0].v)).attr('r', 2.5).style('fill', s.color);
       else svg.append('path').attr('d', line(seg)).style('fill', 'none').style('stroke', s.color).style('stroke-width', 2);
     }));
+    const etfPts = em.map((d) => ({ t: parseMonth(d.date), v: +d.close })).filter((p) => p.t && p.t >= x.domain()[0]);
+    if (etfPts.length > 1) {
+      const y2 = d3.scaleLinear().domain(d3.extent(etfPts, (p) => p.v)).nice().range([H - m.b, m.t]);
+      svg.append('g').selectAll('text').data(y2.ticks(4)).join('text').attr('x', W - m.r + 6).attr('y', (v) => y2(v)).attr('dy', '0.35em')
+        .text((v) => '$' + v);
+      svg.append('path').attr('d', d3.line().x((p) => x(p.t)).y((p) => y2(p.v))(etfPts))
+        .style('fill', 'none').style('stroke', 'var(--c3)').style('stroke-width', 1.75).style('stroke-dasharray', '4 3');
+      series.push({ label: etf.ticker + ' price', money: true, color: col(3), pts: etfPts, segs: [], y: y2 });
+    }
     const tip = el('div', 'tip'); tip.hidden = true; node.appendChild(tip);
     const rule = svg.append('line').attr('y1', m.t).attr('y2', H - m.b).style('stroke', 'var(--ref)').style('opacity', 0);
     const dots = svg.append('g');
@@ -242,13 +263,69 @@ li { margin: 4px 0; }
         const t = d3.utcMonth.round(x.invert(d3.pointer(ev, this)[0]));
         const hits = series.map((s) => ({ s, p: s.pts.find((p) => +p.t === +t) }));
         rule.attr('x1', x(t)).attr('x2', x(t)).style('opacity', 1);
-        dots.selectAll('circle').data(hits.filter((h) => h.p)).join('circle').attr('cx', (h) => x(h.p.t)).attr('cy', (h) => y(h.p.v)).attr('r', 4).style('fill', (h) => h.s.color);
+        dots.selectAll('circle').data(hits.filter((h) => h.p)).join('circle').attr('cx', (h) => x(h.p.t)).attr('cy', (h) => (h.s.y || y)(h.p.v)).attr('r', 4).style('fill', (h) => h.s.color);
         tip.replaceChildren(el('div', null, fmtMonth(t)));
         tip.firstChild.style.fontWeight = '600';
-        hits.forEach((h) => tip.appendChild(el('div', null, `${h.s.label}: ${h.p ? h.p.v.toFixed(h.s.dp) + '%' : 'no figure'}`)));
+        hits.forEach((h) => tip.appendChild(el('div', null, `${h.s.label}: ${!h.p ? 'no figure' : h.s.money ? 'US$' + h.p.v.toFixed(2) : h.p.v.toFixed(h.s.dp) + '%'}`)));
         placeTip(tip, node, ev);
       })
       .on('pointerleave', () => { tip.hidden = true; rule.style('opacity', 0); dots.selectAll('circle').remove(); });
+  }
+
+  function drawYields(data, latest) {
+    const kc = (i) => getComputedStyle(document.documentElement).getPropertyValue('--k' + i).trim();
+    const lg = document.getElementById('ylegend'); lg.replaceChildren();
+    COUNTRIES.forEach((c, i) => { const s = el('span'); const k = el('span', 'key'); k.style.background = kc(i); s.appendChild(k); s.appendChild(document.createTextNode(c)); lg.appendChild(s); });
+    const hist = data.history || [];
+    [['y10', 'y10', false], ['curve', 'curve', true]].forEach(([id, key, zero]) => {
+      const node = document.getElementById(id); node.replaceChildren();
+      const series = COUNTRIES.map((c, i) => ({ label: c, color: kc(i), pts: hist.filter((r) => r.country === c && r.indicator === key && r.value != null)
+        .map((r) => ({ t: parseMonth(r.date.slice(0, 7)), v: +r.value })).filter((p) => p.t).sort((a, b) => a.t - b.t) })).filter((s) => s.pts.length);
+      if (!series.length) { node.appendChild(el('p', 'small', 'Appears after the next data update.')); return; }
+      const allv = series.flatMap((s) => s.pts.map((p) => p.v));
+      const W = node.clientWidth || 400, H = 240, m = { t: 10, r: 12, b: 24, l: 38 };
+      const x = d3.scaleUtc().domain([parseMonth('2023-01'), d3.utcMonth.floor(new Date())]).range([m.l, W - m.r]);
+      const y = d3.scaleLinear().domain([Math.min(0, d3.min(allv)), Math.max(0, d3.max(allv))]).nice().range([H - m.b, m.t]);
+      const svg = d3.select(node).append('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('height', H).attr('role', 'img')
+        .attr('aria-label', id === 'y10' ? '10-year government bond yields by country since 2023' : 'Yield curve, 10-year minus 3-month, by country since 2023');
+      const yt = y.ticks(5);
+      svg.append('g').selectAll('line').data(yt).join('line').attr('x1', m.l).attr('x2', W - m.r).attr('y1', (v) => y(v)).attr('y2', (v) => y(v))
+        .style('stroke', (v) => (v === 0 ? 'var(--ref)' : 'var(--grid)')).style('stroke-width', (v) => (v === 0 && zero ? 1.5 : 1));
+      svg.append('g').selectAll('text').data(yt).join('text').attr('x', m.l - 6).attr('y', (v) => y(v)).attr('dy', '0.35em').attr('text-anchor', 'end').text((v) => v + '%');
+      svg.append('g').selectAll('text').data(d3.utcYear.range(parseMonth('2023-01'), new Date())).join('text').attr('x', (v) => x(v)).attr('y', H - 6).text((v) => v.getUTCFullYear());
+      const line = d3.line().x((p) => x(p.t)).y((p) => y(p.v));
+      series.forEach((s) => svg.append('path').attr('d', line(s.pts)).style('fill', 'none').style('stroke', s.color).style('stroke-width', 2));
+      const tip = el('div', 'tip'); tip.hidden = true; node.appendChild(tip);
+      const rule = svg.append('line').attr('y1', m.t).attr('y2', H - m.b).style('stroke', 'var(--ref)').style('opacity', 0);
+      const dots = svg.append('g');
+      svg.append('rect').attr('x', m.l).attr('width', Math.max(0, W - m.l - m.r)).attr('height', H).style('fill', 'transparent')
+        .on('pointermove', function (ev) {
+          const t = d3.utcMonth.round(x.invert(d3.pointer(ev, this)[0]));
+          const hits = series.map((s) => ({ s, p: s.pts.find((p) => +p.t === +t) })).filter((h) => h.p).sort((a, b) => b.p.v - a.p.v);
+          rule.attr('x1', x(t)).attr('x2', x(t)).style('opacity', 1);
+          dots.selectAll('circle').data(hits).join('circle').attr('cx', (h) => x(h.p.t)).attr('cy', (h) => y(h.p.v)).attr('r', 3.5).style('fill', (h) => h.s.color);
+          tip.replaceChildren(el('div', null, fmtMonth(t))); tip.firstChild.style.fontWeight = '600';
+          if (!hits.length) tip.appendChild(el('div', null, 'No figures'));
+          hits.forEach((h) => tip.appendChild(el('div', null, `${h.s.label}: ${(h.p.v > 0 && zero ? '+' : '') + h.p.v.toFixed(2)}%`)));
+          placeTip(tip, node, ev);
+        })
+        .on('pointerleave', () => { tip.hidden = true; rule.style('opacity', 0); dots.selectAll('circle').remove(); });
+    });
+    const tb = document.getElementById('ytab'); tb.replaceChildren();
+    COUNTRIES.forEach((c) => {
+      const a = latest[c + '|y10'], s = latest[c + '|y3m'] || latest[c + '|rate'], cv = latest[c + '|curve'];
+      if (!a) return;
+      const tr = el('tr');
+      tr.appendChild(el('td', null, c));
+      tr.appendChild(el('td', 'v', (+a.value).toFixed(2) + '%'));
+      tr.appendChild(el('td', null, s ? (+s.value).toFixed(2) + '% ' + (latest[c + '|y3m'] ? '(3-month)' : '(policy rate)') : '—'));
+      const td = el('td', 'v', cv ? ((cv.value > 0 ? '+' : '') + (+cv.value).toFixed(2) + ' pts') : '—');
+      if (cv && cv.value < 0) td.style.color = 'var(--down)';
+      tr.appendChild(td);
+      tr.appendChild(el('td', null, periodText(a.period)));
+      tb.appendChild(tr);
+    });
+    if (!tb.children.length) { const tr = el('tr'); const td = el('td', null, 'Appears after the next data update.'); td.colSpan = 5; tr.appendChild(td); tb.appendChild(tr); }
   }
 
   function drawGap(node, rows) {

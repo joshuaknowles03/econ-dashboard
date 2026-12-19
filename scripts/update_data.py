@@ -29,6 +29,7 @@ SOURCES = {
     "oecd_unemp": {"name": "OECD monthly unemployment rates", "url": "https://data-explorer.oecd.org/"},
     "eurostat_hicp": {"name": "Eurostat HICP", "url": "https://ec.europa.eu/eurostat/web/hicp"},
     "bis_rates": {"name": "BIS central bank policy rates", "url": "https://data.bis.org/topics/CBPOL"},
+    "oecd_yields": {"name": "OECD financial market rates", "url": "https://data-explorer.oecd.org/"},
 }
 
 
@@ -91,6 +92,19 @@ def fetch_oecd_unemp():
     return out
 
 
+def fetch_oecd_yields():
+    """10-year government bond yields (IRLT) and 3-month rates (IR3TIB), monthly averages."""
+    url = ("https://sdmx.oecd.org/public/rest/data/OECD.SDD.STES,DSD_STES@DF_FINMARK,4.0/"
+           f"AUS+USA+GBR+FRA+JPN+CHN.M.IRLT+IR3TIB.PA.....?startPeriod={START}&format=csvfile")
+    key = {"IRLT": "y10", "IR3TIB": "y3m"}
+    out = {}
+    for row, v in sdmx_csv_rows(get(url)):
+        c, ind = COUNTRIES.get(row.get("REF_AREA")), key.get(row.get("MEASURE"))
+        if c and ind:
+            out.setdefault((c, ind), {})[month_of(row["TIME_PERIOD"])] = round(v, 2)
+    return out
+
+
 def fetch_eurostat_hicp():
     url = ("https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_minr"
            f"?geo=FR&unit=RCH_A&coicop18=TOTAL&sinceTimePeriod={START}")
@@ -148,7 +162,16 @@ CPI_LABEL = {
 }
 
 
+CURVE_SHORT = {}
+
+
 def label(country, ind):
+    if ind == "y10":
+        return "10-year government bond yield, monthly average"
+    if ind == "y3m":
+        return "3-month interbank rate, monthly average"
+    if ind == "curve":
+        return "10-year yield minus " + CURVE_SHORT.get(country, "3-month rate")
     if ind == "rate":
         return RATE_LABEL[country]
     if ind == "cpi":
@@ -173,7 +196,8 @@ def main():
 
     series, src_of, status, rate_days = {}, {}, [], {}
     jobs = [("oecd_cpi", fetch_oecd_cpi), ("oecd_unemp", fetch_oecd_unemp),
-            ("eurostat_hicp", fetch_eurostat_hicp), ("bis_rates", fetch_bis_rates)]
+            ("eurostat_hicp", fetch_eurostat_hicp), ("bis_rates", fetch_bis_rates),
+            ("oecd_yields", fetch_oecd_yields)]
     for key, fn in jobs:
         prev = old_status.get(key, {})
         try:
@@ -205,6 +229,24 @@ def main():
             series[k] = s
             src_of[k] = old_meta.get(k, {}).get("source_key", "kept")
             kept.add(k)
+
+    # yield curve: 10-year minus 3-month; where no 3-month rate exists, the policy rate stands in
+    for c in COUNTRIES.values():
+        y10 = series.get((c, "y10"))
+        if not y10:
+            continue
+        short = series.get((c, "y3m")) or {}
+        pol = series.get((c, "rate")) or {}
+        curve = {}
+        for d, v in y10.items():
+            sv = short.get(d, pol.get(d))
+            if sv is not None:
+                curve[d] = round(v - sv, 2)
+        if curve:
+            series[(c, "curve")] = curve
+            src_of[(c, "curve")] = src_of.get((c, "y10"))
+            if not short:
+                CURVE_SHORT[c] = "policy rate"
 
     history, latest = [], []
     man_meta = {(m["country"], m["indicator"]): m for m in manual.get("series", [])}
