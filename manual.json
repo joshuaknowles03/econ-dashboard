@@ -1,0 +1,85 @@
+{
+ "_how_to_edit": "Figures with no free automatic source. Add a new month to 'values' as \"YYYY-MM\": number, save, and the next daily run puts it on the page. Estimates are shown as written, with their 'asof' date.",
+ "series": [
+  {
+   "country": "Japan",
+   "indicator": "cpi",
+   "source": "Statistics Bureau of Japan, via JIL monthly summary",
+   "url": "https://www.jil.go.jp/english/estatis/esaikin/2026/e202611.html",
+   "note": "Updated by hand. All items, annual change.",
+   "values": {
+    "2025-10": 3.0,
+    "2025-11": 2.9,
+    "2025-12": 2.1,
+    "2026-01": 1.5,
+    "2026-02": 1.3,
+    "2026-03": 1.5,
+    "2026-04": 1.4,
+    "2026-05": 1.5,
+    "2026-06": 1.6,
+    "2026-07": 1.9,
+    "2026-08": 1.9,
+    "2026-09": 2.1,
+    "2026-10": 2.3
+   }
+  }
+ ],
+ "latest_only": [
+  {
+   "country": "China",
+   "indicator": "unemp",
+   "measure": "Surveyed urban unemployment rate",
+   "value": 5.1,
+   "period": "2026-11",
+   "source": "National Bureau of Statistics of China",
+   "url": "https://www.stats.gov.cn/english/",
+   "note": "Updated by hand. No history is charted."
+  }
+ ],
+ "estimates": [
+  {
+   "id": "US-nowcast-cpi",
+   "country": "United States",
+   "kind": "Nowcast",
+   "item": "Dec 2026 CPI, annual",
+   "value": 3.44,
+   "asof": "2026-12-17",
+   "source": "Cleveland Fed inflation nowcast",
+   "url": "https://www.clevelandfed.org/indicators-and-data/inflation-nowcasting",
+   "note": "Model estimate, updated daily. Official Dec figure due mid-Jan 2027."
+  },
+  {
+   "id": "US-nowcast-core",
+   "country": "United States",
+   "kind": "Nowcast",
+   "item": "Dec 2026 core CPI, annual",
+   "value": 2.93,
+   "asof": "2026-12-17",
+   "source": "Cleveland Fed inflation nowcast",
+   "url": "https://www.clevelandfed.org/indicators-and-data/inflation-nowcasting",
+   "note": "Model estimate, updated daily."
+  },
+  {
+   "id": "AU-rba-exp",
+   "country": "Australia",
+   "kind": "Economists' forecast",
+   "item": "RBA rate after first 2027 cut (Q3 2027)",
+   "value": 4.6,
+   "asof": "2026-12-06",
+   "source": "Poll of economists, via investingLive",
+   "url": "https://investinglive.com/central-banks/all-35-economists-see-the-rba-holding-at-4-85-this-week-with-two-cuts-expected-in-2027/",
+   "note": "18 of 30 see the first cut in Q3 2027; most see 4.35% by end-2027."
+  },
+  {
+   "id": "UK-boe-signal",
+   "country": "United Kingdom",
+   "kind": "Vote split",
+   "item": "MPC members voting to hike to 4.25%",
+   "value": 4,
+   "asof": "2026-12-17",
+   "source": "Bank of England minutes",
+   "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+   "note": "4 of 9 members. Signals a hike is close; next decision Feb 2027."
+  }
+ ]
+}

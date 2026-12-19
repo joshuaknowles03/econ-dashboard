@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Global economic indicators</title>
+<script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
+<style>
+:root {
+  --bg: #fbfaf7; --panel: #ffffff; --fg: #1f1e1c; --muted: #6b6862; --line: #e4e1da; --grid: #eeebe5; --ref: #b9b4aa;
+  --c0: #2a6fdb; --c1: #d9731c; --c2: #1d9a84; --up: #1b8a4b; --down: #c23b30; --warn: #a86400;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #1a1918; --panel: #242321; --fg: #ecebe8; --muted: #a29f98; --line: #3a3835; --grid: #302e2b; --ref: #6c6862;
+    --c0: #6aa1ff; --c1: #f0954a; --c2: #3cc4a8; --up: #4cc57f; --down: #f07468; --warn: #e0a64a; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 15px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; }
+main { max-width: 1180px; margin: 0 auto; padding: 28px 18px 60px; }
+h1 { font: 400 30px/1.2 Georgia, "Times New Roman", serif; margin: 0 0 6px; }
+h2 { font-size: 19px; font-weight: 600; margin: 36px 0 4px; }
+h3 { font-size: 16px; font-weight: 600; margin: 0; }
+.lede { margin: 0 0 4px; }
+.sub, .meta, .small { font-size: 12.5px; color: var(--muted); }
+.sub { margin: 0 0 12px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 14px; }
+.grid6 { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; }
+.card { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 16px; min-width: 0; position: relative; }
+.stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin-top: 10px; }
+.lab { font-size: 12.5px; color: var(--muted); }
+.num { font: 400 26px/1.2 Georgia, serif; font-variant-numeric: tabular-nums; }
+.pct { font-size: 14px; color: var(--muted); margin-left: 1px; }
+.note { font-size: 12.5px; margin-top: 2px; overflow-wrap: anywhere; }
+.meta a, .small a { color: var(--muted); }
+.tag { display: inline-block; font-size: 11px; border: 1px solid var(--line); border-radius: 99px; padding: 0 6px; color: var(--muted); margin-left: 4px; }
+.tag.warn { color: var(--warn); border-color: var(--warn); }
+.ratenote { font-size: 12.5px; color: var(--muted); margin: 2px 0 0; }
+.legend { display: flex; gap: 14px; flex-wrap: wrap; font-size: 12.5px; color: var(--muted); margin: 0 0 10px; }
+.key { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 6px; vertical-align: middle; }
+.chart { position: relative; }
+.chart svg { display: block; width: 100%; overflow: visible; }
+.chart text { font-size: 11.5px; fill: var(--muted); }
+.chart .clabel { fill: var(--fg); font-size: 13px; }
+.tip { position: absolute; pointer-events: none; background: var(--panel); border: 1px solid var(--line); box-shadow: 0 4px 14px rgba(0,0,0,.14); border-radius: 8px; padding: 6px 8px; font-size: 12.5px; white-space: nowrap; z-index: 2; }
+.etf .px { font: 400 24px/1.2 Georgia, serif; font-variant-numeric: tabular-nums; }
+.chg { font-size: 13px; font-variant-numeric: tabular-nums; }
+.chg.up { color: var(--up); } .chg.down { color: var(--down); }
+.tablewrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-size: 13px; }
+th { text-align: left; color: var(--muted); font-weight: 600; padding: 6px 8px; border-bottom: 1px solid var(--line); }
+td { padding: 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+td.v { font-variant-numeric: tabular-nums; font-weight: 600; white-space: nowrap; }
+details { margin-top: 30px; font-size: 13px; color: var(--muted); }
+summary { cursor: pointer; color: var(--fg); }
+li { margin: 4px 0; }
+.err { color: var(--down); }
+@media (max-width: 420px) { .stats { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<main>
+  <h1>Global economic indicators</h1>
+  <p class="lede" id="lede">Loading the latest figures…</p>
+  <p class="sub" id="asof"></p>
+
+  <h2>Market ETFs</h2>
+  <p class="sub">One broad-market fund per country, all listed in New York and priced in US dollars, so they also move with each currency. Refreshed about every 30 minutes while US markets are open.</p>
+  <div class="grid6" id="etfs"></div>
+
+  <h2>By country</h2>
+  <div class="grid" id="cards"></div>
+
+  <h2>Each country over time</h2>
+  <p class="sub">Monthly since January 2023, all on the same scale. Hover or tap a chart to read a month.</p>
+  <div class="legend"><span><span class="key" style="background:var(--c0)"></span>Inflation (annual)</span><span><span class="key" style="background:var(--c1)"></span>Policy rate</span><span><span class="key" style="background:var(--c2)"></span>Unemployment</span></div>
+  <div class="grid" id="hist"></div>
+
+  <h2>Policy rate against inflation</h2>
+  <p class="sub">The gap is the real policy rate: the policy rate minus the latest annual inflation. Positive means policy is tighter than inflation.</p>
+  <div class="card"><div class="legend"><span><span class="key" style="background:var(--c0)"></span>Inflation</span><span><span class="key" style="background:var(--c1)"></span>Policy rate</span></div><div class="chart" id="gap"></div></div>
+
+  <h2>Estimates and what comes next</h2>
+  <p class="sub">Forecasts and signals, not official figures. These are kept by hand in manual.json, with the date each was checked.</p>
+  <div class="tablewrap"><table><thead><tr><th>Country</th><th>Kind</th><th>What</th><th>Value</th><th>As of</th><th>Note</th><th>Source</th></tr></thead><tbody id="est"></tbody></table></div>
+
+  <details>
+    <summary>Sources and how the figures compare</summary>
+    <ul>
+      <li>Inflation: OECD consumer price data for Australia, China, the UK and the US; Eurostat's harmonised index (HICP) for France; Japan is kept by hand in manual.json. Australia is quarterly before April 2025 and monthly after.</li>
+      <li>Policy rates: the Bank for International Settlements' central bank policy rate series. The US figure is the midpoint of the Fed's target range. France uses the European Central Bank's deposit rate, which covers the whole euro area. China uses the 1-year Loan Prime Rate.</li>
+      <li>Unemployment: OECD monthly harmonised rates, seasonally adjusted. These can differ a little from national headline figures, for example France's quarterly INSEE figure. China's surveyed urban rate is kept by hand and has no chart.</li>
+      <li>The indicator data refreshes once a day. A figure only changes when the source publishes a new month, which for most countries is a few weeks after the month ends.</li>
+      <li>ETF prices come from Yahoo Finance's public feed, with Stooq as a backup. Neither is an official exchange feed, and either can change without notice.</li>
+    </ul>
+  </details>
+</main>
+
+<script>
+(function () {
+  const COUNTRIES = ['Australia', 'United States', 'United Kingdom', 'China', 'France', 'Japan'];
+  const IND = [['cpi', 'Inflation', 1], ['rate', 'Policy rate', 2], ['unemp', 'Unemployment', 1]];
+  const col = (i) => getComputedStyle(document.documentElement).getPropertyValue('--c' + i).trim();
+  const fmtMonth = d3.utcFormat('%b %Y');
+  const parseMonth = d3.utcParse('%Y-%m');
+  const local = (iso) => !iso ? '' : /^\d{4}-\d{2}-\d{2}$/.test(iso) ? 'close of ' + d3.utcFormat('%-d %b %Y')(d3.utcParse('%Y-%m-%d')(iso)) : new Date(iso).toLocaleString(undefined, { day: 'numeric', month: 'short', year: 'numeric', hour: 'numeric', minute: '2-digit' });
+  const periodText = (p) => {
+    if (!p) return '';
+    if (/^\d{4}-\d{2}-\d{2}/.test(p)) return 'as at ' + d3.utcFormat('%-d %b %Y')(d3.utcParse('%Y-%m-%d')(p.slice(0, 10)));
+    const m = parseMonth(p.slice(0, 7)); return m ? fmtMonth(m) : p;
+  };
+  const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+  const safeLink = (url, text) => {
+    if (/^https:\/\//.test(url || '')) { const a = el('a', null, text); a.href = url; a.target = '_blank'; a.rel = 'noopener noreferrer'; return a; }
+    return document.createTextNode(text || '');
+  };
+  const bust = '?t=' + Math.floor(Date.now() / 60000);
+
+  function placeTip(tip, host, ev) {
+    const [mx, my] = d3.pointer(ev, host);
+    tip.hidden = false;
+    const tw = tip.offsetWidth;
+    tip.style.left = Math.max(0, Math.min(mx + 12, host.clientWidth - tw)) + 'px';
+    tip.style.top = (my + 14) + 'px';
+  }
+
+  // ---------- indicators ----------
+  fetch('data.json' + bust).then((r) => r.json()).then(drawData).catch((e) => {
+    document.getElementById('lede').textContent = 'Could not load the indicator data.';
+    console.error(e);
+  });
+  fetch('prices.json' + bust).then((r) => r.json()).then(drawPrices).catch((e) => {
+    document.getElementById('etfs').textContent = 'Could not load ETF prices.';
+    console.error(e);
+  });
+
+  function drawData(data) {
+    const latest = {};
+    (data.latest || []).forEach((r) => { latest[r.country + '|' + r.indicator] = r; });
+    const status = data.status || [];
+
+    // summary line
+    const rr = COUNTRIES.map((c) => {
+      const a = latest[c + '|cpi'], b = latest[c + '|rate'];
+      return a && b ? { country: c, cpi: +a.value, rate: +b.value, real: +b.value - +a.value } : null;
+    }).filter(Boolean);
+    if (rr.length) {
+      const hi = rr.reduce((x, y) => (y.cpi > x.cpi ? y : x)), lo = rr.reduce((x, y) => (y.cpi < x.cpi ? y : x));
+      const pos = rr.filter((r) => r.real > 0).length;
+      document.getElementById('lede').textContent =
+        `Inflation is highest in ${hi.country} at ${hi.cpi.toFixed(1)}% and lowest in ${lo.country} at ${lo.cpi.toFixed(1)}%. Policy rates sit above inflation in ${pos} of ${rr.length} countries.`;
+    }
+    const asof = document.getElementById('asof');
+    if (data.seeded) {
+      asof.textContent = 'Showing the starting snapshot from 18 December 2026. The first automatic refresh replaces it.';
+    } else {
+      const bad = status.filter((s) => s.ok === false);
+      asof.textContent = `Indicators checked ${local(data.generated_at)} (your time). ` +
+        (bad.length ? `Couldn't refresh: ${bad.map((s) => s.name).join(', ')}, so their last good figures are shown.` : 'All automatic sources refreshed.');
+    }
+
+    // cards
+    const RATE = { 'Australia': 'RBA cash rate', 'United States': 'Fed target range, midpoint', 'United Kingdom': 'Bank of England Bank Rate',
+      'China': '1-year Loan Prime Rate', 'France': 'ECB deposit rate (euro area)', 'Japan': 'Bank of Japan policy rate' };
+    const cards = document.getElementById('cards');
+    cards.replaceChildren();
+    COUNTRIES.forEach((c) => {
+      const card = el('section', 'card');
+      card.appendChild(el('h3', null, c));
+      card.appendChild(el('p', 'ratenote', 'Policy rate: ' + RATE[c]));
+      const stats = el('div', 'stats');
+      IND.forEach(([k, lab, dp]) => {
+        const r = latest[c + '|' + k];
+        const s = el('div');
+        s.appendChild(el('div', 'lab', k === 'unemp' ? 'Unemployment' : lab));
+        const n = el('div', 'num', r ? (+r.value).toFixed(dp === 2 ? 2 : 1) : '—');
+        if (r) n.appendChild(el('span', 'pct', '%'));
+        s.appendChild(n);
+        if (r) {
+          const m = el('div', 'meta', periodText(r.period));
+          if (!r.auto) m.appendChild(el('span', 'tag', 'by hand'));
+          if (r.stale) m.appendChild(el('span', 'tag warn', 'not refreshed'));
+          s.appendChild(m);
+          if (r.note) s.appendChild(el('div', 'note', r.note));
+          const src = el('div', 'meta'); src.appendChild(safeLink(r.url, r.source)); s.appendChild(src);
+        }
+        stats.appendChild(s);
+      });
+      card.appendChild(stats);
+      cards.appendChild(card);
+    });
+
+    // history charts
+    const all = (data.history || []).filter((r) => r.value != null);
+    const host = document.getElementById('hist');
+    host.replaceChildren();
+    const lo = Math.min(0, d3.min(all, (r) => r.value) || 0), hi = d3.max(all, (r) => r.value) || 5;
+    const GAPS = { 'Australia': 'Inflation is quarterly before April 2025.', 'China': 'No unemployment history.', 'France': 'Inflation is the harmonised measure (HICP).' };
+    COUNTRIES.forEach((c) => {
+      const card = el('section', 'card');
+      card.appendChild(el('h3', null, c));
+      const ch = el('div', 'chart'); card.appendChild(ch);
+      if (GAPS[c]) card.appendChild(el('p', 'small', GAPS[c]));
+      host.appendChild(card);
+      drawHist(ch, c, all.filter((r) => r.country === c), lo, hi);
+    });
+
+    drawGap(document.getElementById('gap'), rr);
+    drawEstimates(data.estimates || []);
+  }
+
+  function drawHist(node, country, rows, lo, hi) {
+    const W = node.clientWidth || 400, H = 220, m = { t: 10, r: 12, b: 24, l: 34 };
+    const x = d3.scaleUtc().domain([parseMonth('2023-01'), d3.utcMonth.floor(new Date())]).range([m.l, W - m.r]);
+    const y = d3.scaleLinear().domain([Math.floor(lo), Math.ceil(hi)]).nice().range([H - m.b, m.t]);
+    const svg = d3.select(node).append('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('height', H)
+      .attr('role', 'img').attr('aria-label', `${country}: inflation, policy rate and unemployment since 2023`);
+    const yt = y.ticks(5);
+    svg.append('g').selectAll('line').data(yt).join('line').attr('x1', m.l).attr('x2', W - m.r)
+      .attr('y1', (v) => y(v)).attr('y2', (v) => y(v)).style('stroke', (v) => (v === 0 ? 'var(--ref)' : 'var(--grid)'));
+    svg.append('g').selectAll('text').data(yt).join('text').attr('x', m.l - 6).attr('y', (v) => y(v)).attr('dy', '0.35em')
+      .attr('text-anchor', 'end').text((v) => v + '%');
+    const years = d3.utcYear.range(parseMonth('2023-01'), new Date());
+    svg.append('g').selectAll('text').data(years).join('text').attr('x', (v) => x(v)).attr('y', H - 6).text((v) => v.getUTCFullYear());
+    const series = IND.map(([key, label, dp], i) => {
+      const pts = rows.filter((r) => r.indicator === key).map((r) => ({ t: parseMonth(r.date.slice(0, 7)), v: +r.value }))
+        .filter((p) => p.t).sort((a, b) => a.t - b.t);
+      const segs = []; let cur = [];
+      pts.forEach((p, j) => { if (j && p.t - pts[j - 1].t > 95 * 864e5) { segs.push(cur); cur = []; } cur.push(p); });
+      if (cur.length) segs.push(cur);
+      return { label, dp, color: col(i), pts, segs };
+    });
+    const line = d3.line().x((p) => x(p.t)).y((p) => y(p.v));
+    series.forEach((s) => s.segs.forEach((seg) => {
+      if (seg.length === 1) svg.append('circle').attr('cx', x(seg[0].t)).attr('cy', y(seg[0].v)).attr('r', 2.5).style('fill', s.color);
+      else svg.append('path').attr('d', line(seg)).style('fill', 'none').style('stroke', s.color).style('stroke-width', 2);
+    }));
+    const tip = el('div', 'tip'); tip.hidden = true; node.appendChild(tip);
+    const rule = svg.append('line').attr('y1', m.t).attr('y2', H - m.b).style('stroke', 'var(--ref)').style('opacity', 0);
+    const dots = svg.append('g');
+    svg.append('rect').attr('x', m.l).attr('y', 0).attr('width', Math.max(0, W - m.l - m.r)).attr('height', H).style('fill', 'transparent')
+      .on('pointermove', function (ev) {
+        const t = d3.utcMonth.round(x.invert(d3.pointer(ev, this)[0]));
+        const hits = series.map((s) => ({ s, p: s.pts.find((p) => +p.t === +t) }));
+        rule.attr('x1', x(t)).attr('x2', x(t)).style('opacity', 1);
+        dots.selectAll('circle').data(hits.filter((h) => h.p)).join('circle').attr('cx', (h) => x(h.p.t)).attr('cy', (h) => y(h.p.v)).attr('r', 4).style('fill', (h) => h.s.color);
+        tip.replaceChildren(el('div', null, fmtMonth(t)));
+        tip.firstChild.style.fontWeight = '600';
+        hits.forEach((h) => tip.appendChild(el('div', null, `${h.s.label}: ${h.p ? h.p.v.toFixed(h.s.dp) + '%' : 'no figure'}`)));
+        placeTip(tip, node, ev);
+      })
+      .on('pointerleave', () => { tip.hidden = true; rule.style('opacity', 0); dots.selectAll('circle').remove(); });
+  }
+
+  function drawGap(node, rows) {
+    node.replaceChildren();
+    if (!rows.length) { node.textContent = '—'; return; }
+    const W = node.clientWidth || 600, rowH = 44, top = 24, bottom = 8, H = top + rows.length * rowH + bottom;
+    const svg = d3.select(node).append('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('height', H)
+      .attr('role', 'img').attr('aria-label', 'Inflation and policy rate for each country, with the gap between them');
+    const meas = svg.append('g'); let lw = 0;
+    rows.forEach((r) => { const t = meas.append('text').attr('class', 'clabel').text(r.country); lw = Math.max(lw, t.node().getComputedTextLength ? t.node().getComputedTextLength() : 90); });
+    meas.remove();
+    const left = Math.ceil(lw) + 16;
+    const maxV = d3.max(rows, (r) => Math.max(r.cpi, r.rate)), minV = Math.min(0, d3.min(rows, (r) => Math.min(r.cpi, r.rate)));
+    const x = d3.scaleLinear().domain([Math.floor(minV), Math.ceil(maxV + 0.5)]).range([left, Math.max(left + 50, W - 70)]);
+    const ticks = x.ticks(W < 500 ? 4 : 6);
+    svg.append('g').selectAll('line').data(ticks).join('line').attr('x1', (t) => x(t)).attr('x2', (t) => x(t)).attr('y1', top - 6).attr('y2', H - bottom).style('stroke', 'var(--grid)');
+    svg.append('g').selectAll('text').data(ticks).join('text').attr('x', (t) => x(t)).attr('y', top - 10).attr('text-anchor', 'middle').text((t) => t + '%');
+    const tip = el('div', 'tip'); tip.hidden = true; node.appendChild(tip);
+    const g = svg.append('g').selectAll('g').data(rows).join('g').attr('transform', (r, i) => `translate(0, ${top + i * rowH + rowH / 2})`);
+    g.append('rect').attr('y', -rowH / 2).attr('width', W).attr('height', rowH).style('fill', 'transparent');
+    g.append('text').attr('class', 'clabel').attr('dy', '0.35em').text((r) => r.country);
+    g.append('line').attr('x1', (r) => x(r.cpi)).attr('x2', (r) => x(r.rate)).style('stroke', 'var(--ref)').style('stroke-width', 3);
+    g.append('circle').attr('cx', (r) => x(r.cpi)).attr('r', 7).style('fill', col(0));
+    g.append('circle').attr('cx', (r) => x(r.rate)).attr('r', 7).style('fill', col(1));
+    const sign = (v) => (v > 0 ? '+' : '') + v.toFixed(2);
+    g.append('text').attr('x', (r) => Math.max(x(r.cpi), x(r.rate)) + 12).attr('dy', '0.35em').text((r) => sign(r.real) + ' pts');
+    g.on('pointermove', function (ev, r) {
+      tip.textContent = `${r.country}: inflation ${r.cpi.toFixed(1)}%, policy rate ${r.rate.toFixed(2)}%, real rate ${sign(r.real)} pts`;
+      placeTip(tip, node, ev);
+    }).on('pointerleave', () => { tip.hidden = true; });
+  }
+
+  function drawEstimates(rows) {
+    const tb = document.getElementById('est'); tb.replaceChildren();
+    if (!rows.length) { const tr = el('tr'); const td = el('td', null, 'No estimates listed.'); td.colSpan = 7; tr.appendChild(td); tb.appendChild(tr); return; }
+    rows.forEach((r) => {
+      const tr = el('tr');
+      [r.country, r.kind, r.item].forEach((v) => tr.appendChild(el('td', null, v)));
+      tr.appendChild(el('td', 'v', r.kind === 'Vote split' ? `${r.value} of 9` : (+r.value).toFixed(2) + '%'));
+      tr.appendChild(el('td', null, r.asof ? d3.utcFormat('%-d %b %Y')(d3.utcParse('%Y-%m-%d')(r.asof)) : ''));
+      tr.appendChild(el('td', null, r.note));
+      const td = el('td'); td.appendChild(safeLink(r.url, r.source)); tr.appendChild(td);
+      tb.appendChild(tr);
+    });
+  }
+
+  // ---------- ETF prices ----------
+  function drawPrices(p) {
+    const host = document.getElementById('etfs'); host.replaceChildren();
+    const quotes = p.quotes || [];
+    if (!quotes.length) { host.appendChild(el('p', 'small', 'Prices appear after the first automatic price update.')); return; }
+    const order = (q) => COUNTRIES.indexOf(q.country);
+    quotes.slice().sort((a, b) => order(a) - order(b)).forEach((q) => {
+      const card = el('section', 'card etf');
+      card.appendChild(el('div', 'lab', q.country));
+      const h = el('h3', null, q.ticker); card.appendChild(h);
+      card.appendChild(el('div', 'small', q.name));
+      if (q.price == null) { card.appendChild(el('div', 'small', 'No price yet.')); host.appendChild(card); return; }
+      card.appendChild(el('div', 'px', 'US$' + (+q.price).toFixed(2)));
+      if (q.prev_close) {
+        const ch = q.price - q.prev_close, pc = ch / q.prev_close * 100;
+        const c = el('div', 'chg ' + (ch >= 0 ? 'up' : 'down'), `${ch >= 0 ? '+' : ''}${ch.toFixed(2)} (${pc >= 0 ? '+' : ''}${pc.toFixed(2)}%) on the day`);
+        card.appendChild(c);
+      }
+      if (q.spark && q.spark.length > 1) {
+        const W = 150, H = 34, s = q.spark.map((d) => ({ t: new Date(d.t), c: d.c }));
+        const x = d3.scaleUtc().domain(d3.extent(s, (d) => d.t)).range([1, W - 1]);
+        const y = d3.scaleLinear().domain(d3.extent(s, (d) => d.c)).range([H - 2, 2]);
+        const svg = d3.select(card).append('div').attr('class', 'chart').append('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('height', H)
+          .attr('role', 'img').attr('aria-label', `${q.ticker} closing prices over the last month`);
+        svg.append('path').attr('d', d3.line().x((d) => x(d.t)).y((d) => y(d.c))(s)).style('fill', 'none').style('stroke', col(0)).style('stroke-width', 1.5);
+        card.appendChild(el('div', 'small', 'Last month'));
+      }
+      const m = el('div', 'small', `${q.source || ''}, ${local(q.as_of)}`);
+      if (q.stale) m.appendChild(el('span', 'tag warn', 'not refreshed'));
+      card.appendChild(m);
+      host.appendChild(card);
+    });
+  }
+})();
+</script>
+</body>
+</html>

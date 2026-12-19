@@ -1,0 +1,4791 @@
+{
+ "generated_at": "2026-12-18T23:00:00Z",
+ "latest": [
+  {
+   "country": "Australia",
+   "indicator": "cpi",
+   "measure": "CPI, annual change",
+   "value": 4.9,
+   "period": "2026-10",
+   "source": "OECD consumer prices",
+   "url": "https://data-explorer.oecd.org/",
+   "source_key": "oecd_cpi",
+   "auto": true,
+   "stale": false,
+   "note": ""
+  },
+  {
+   "country": "Australia",
+   "indicator": "rate",
+   "measure": "RBA cash rate target",
+   "value": 4.85,
+   "period": "2026-12-15",
+   "source": "BIS central bank policy rates",
+   "url": "https://data.bis.org/topics/CBPOL",
+   "source_key": "bis_rates",
+   "auto": true,
+   "stale": false,
+   "note": ""
+  },
+  {
+   "country": "Australia",
+   "indicator": "unemp",
+   "measure": "Unemployment rate, seasonally adjusted",
+   "value": 4.8,
+   "period": "2026-11",
+   "source": "OECD monthly unemployment rates",
+   "url": "https://data-explorer.oecd.org/",
+   "source_key": "oecd_unemp",
+   "auto": true,
+   "stale": false,
+   "note": ""
+  },
+  {
+   "country": "China",
+   "indicator": "cpi",
+   "measure": "CPI, annual change",
+   "value": 0.6,
+   "period": "2026-11",
+   "source": "OECD consumer prices",
+   "url": "https://data-explorer.oecd.org/",
+   "source_key": "oecd_cpi",
+   "auto": true,
+   "stale": false,
+   "note": ""
+  },
+  {
+   "country": "China",
+   "indicator": "rate",
+   "measure": "1-year Loan Prime Rate",
+   "value": 3.0,
+   "period": "2026-12-15",
+   "source": "BIS central bank policy rates",
+   "url": "https://data.bis.org/topics/CBPOL",
+   "source_key": "bis_rates",
+   "auto": true,
+   "stale": false,
+   "note": ""
+  },
+  {
+   "country": "France",
+   "indicator": "cpi",
+   "measure": "HICP, annual change (euro area measure)",
+   "value": 3.1,
+   "period": "2026-11",
+   "source": "Eurostat HICP",
+   "url": "https://ec.europa.eu/eurostat/web/hicp",
+   "source_key": "eurostat_hicp",
+   "auto": true,
+   "stale": false,
+   "note": ""
+  },
+  {
+   "country": "France",
+   "indicator": "rate",
+   "measure": "ECB deposit facility rate (euro area)",
+   "value": 2.5,
+   "period": "2026-12-15",
+   "source": "BIS central bank policy rates",
+   "url": "https://data.bis.org/topics/CBPOL",
+   "source_key": "bis_rates",
+   "auto": true,
+   "stale": false,
+   "note": ""
+  },
+  {
+   "country": "France",
+   "indicator": "unemp",
+   "measure": "Unemployment rate, seasonally adjusted",
+   "value": 8.5,
+   "period": "2026-09",
+   "source": "OECD monthly unemployment rates",
+   "url": "https://data-explorer.oecd.org/",
+   "source_key": "oecd_unemp",
+   "auto": true,
+   "stale": false,
+   "note": ""
+  },
+  {
+   "country": "Japan",
+   "indicator": "cpi",
+   "measure": "CPI, annual change",
+   "value": 2.3,
+   "period": "2026-10",
+   "source": "Statistics Bureau of Japan, via JIL monthly summary",
+   "url": "https://www.jil.go.jp/english/estatis/esaikin/2026/e202611.html",
+   "source_key": "manual",
+   "auto": false,
+   "stale": false,
+   "note": "Updated by hand. All items, annual change."
+  },
+  {
+   "country": "Japan",
+   "indicator": "rate",
+   "measure": "Bank of Japan policy rate",
+   "value": 1.25,
+   "period": "2026-12-15",
+   "source": "BIS central bank policy rates",
+   "url": "https://data.bis.org/topics/CBPOL",
+   "source_key": "bis_rates",
+   "auto": true,
+   "stale": false,
+   "note": ""
+  },
+  {
+   "country": "Japan",
+   "indicator": "unemp",
+   "measure": "Unemployment rate, seasonally adjusted",
+   "value": 2.4,
+   "period": "2026-10",
+   "source": "OECD monthly unemployment rates",
+   "url": "https://data-explorer.oecd.org/",
+   "source_key": "oecd_unemp",
+   "auto": true,
+   "stale": false,
+   "note": ""
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "cpi",
+   "measure": "CPI, annual change",
+   "value": 3.6,
+   "period": "2026-11",
+   "source": "OECD consumer prices",
+   "url": "https://data-explorer.oecd.org/",
+   "source_key": "oecd_cpi",
+   "auto": true,
+   "stale": false,
+   "note": ""
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "rate",
+   "measure": "Bank of England Bank Rate",
+   "value": 4.0,
+   "period": "2026-12-15",
+   "source": "BIS central bank policy rates",
+   "url": "https://data.bis.org/topics/CBPOL",
+   "source_key": "bis_rates",
+   "auto": true,
+   "stale": false,
+   "note": ""
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "unemp",
+   "measure": "Unemployment rate, seasonally adjusted",
+   "value": 4.7,
+   "period": "2026-10",
+   "source": "OECD monthly unemployment rates",
+   "url": "https://data-explorer.oecd.org/",
+   "source_key": "oecd_unemp",
+   "auto": true,
+   "stale": false,
+   "note": ""
+  },
+  {
+   "country": "United States",
+   "indicator": "cpi",
+   "measure": "CPI, annual change",
+   "value": 3.7,
+   "period": "2026-11",
+   "source": "OECD consumer prices",
+   "url": "https://data-explorer.oecd.org/",
+   "source_key": "oecd_cpi",
+   "auto": true,
+   "stale": false,
+   "note": ""
+  },
+  {
+   "country": "United States",
+   "indicator": "rate",
+   "measure": "Fed funds target range, midpoint",
+   "value": 4.125,
+   "period": "2026-12-15",
+   "source": "BIS central bank policy rates",
+   "url": "https://data.bis.org/topics/CBPOL",
+   "source_key": "bis_rates",
+   "auto": true,
+   "stale": false,
+   "note": ""
+  },
+  {
+   "country": "United States",
+   "indicator": "unemp",
+   "measure": "Unemployment rate, seasonally adjusted",
+   "value": 4.0,
+   "period": "2026-11",
+   "source": "OECD monthly unemployment rates",
+   "url": "https://data-explorer.oecd.org/",
+   "source_key": "oecd_unemp",
+   "auto": true,
+   "stale": false,
+   "note": ""
+  },
+  {
+   "country": "China",
+   "indicator": "unemp",
+   "measure": "Surveyed urban unemployment rate",
+   "value": 5.1,
+   "period": "2026-11",
+   "source": "National Bureau of Statistics of China",
+   "url": "https://www.stats.gov.cn/english/",
+   "note": "Updated by hand. No history is charted.",
+   "auto": false,
+   "source_key": "manual"
+  }
+ ],
+ "history": [
+  {
+   "country": "Australia",
+   "indicator": "cpi",
+   "date": "2023-03",
+   "value": 7.0
+  },
+  {
+   "country": "Australia",
+   "indicator": "cpi",
+   "date": "2023-06",
+   "value": 6.0
+  },
+  {
+   "country": "Australia",
+   "indicator": "cpi",
+   "date": "2023-09",
+   "value": 5.3
+  },
+  {
+   "country": "Australia",
+   "indicator": "cpi",
+   "date": "2023-12",
+   "value": 4.1
+  },
+  {
+   "country": "Australia",
+   "indicator": "cpi",
+   "date": "2024-03",
+   "value": 3.6
+  },
+  {
+   "country": "Australia",
+   "indicator": "cpi",
+   "date": "2024-06",
+   "value": 3.8
+  },
+  {
+   "country": "Australia",
+   "indicator": "cpi",
+   "date": "2024-09",
+   "value": 2.9
+  },
+  {
+   "country": "Australia",
+   "indicator": "cpi",
+   "date": "2024-12",
+   "value": 2.4
+  },
+  {
+   "country": "Australia",
+   "indicator": "cpi",
+   "date": "2025-03",
+   "value": 2.4
+  },
+  {
+   "country": "Australia",
+   "indicator": "cpi",
+   "date": "2025-04",
+   "value": 2.4
+  },
+  {
+   "country": "Australia",
+   "indicator": "cpi",
+   "date": "2025-05",
+   "value": 2.1
+  },
+  {
+   "country": "Australia",
+   "indicator": "cpi",
+   "date": "2025-06",
+   "value": 1.9
+  },
+  {
+   "country": "Australia",
+   "indicator": "cpi",
+   "date": "2025-07",
+   "value": 3.0
+  },
+  {
+   "country": "Australia",
+   "indicator": "cpi",
+   "date": "2025-08",
+   "value": 3.2
+  },
+  {
+   "country": "Australia",
+   "indicator": "cpi",
+   "date": "2025-09",
+   "value": 3.6
+  },
+  {
+   "country": "Australia",
+   "indicator": "cpi",
+   "date": "2025-10",
+   "value": 3.8
+  },
+  {
+   "country": "Australia",
+   "indicator": "cpi",
+   "date": "2025-11",
+   "value": 3.4
+  },
+  {
+   "country": "Australia",
+   "indicator": "cpi",
+   "date": "2025-12",
+   "value": 3.8
+  },
+  {
+   "country": "Australia",
+   "indicator": "cpi",
+   "date": "2026-01",
+   "value": 3.8
+  },
+  {
+   "country": "Australia",
+   "indicator": "cpi",
+   "date": "2026-02",
+   "value": 3.7
+  },
+  {
+   "country": "Australia",
+   "indicator": "cpi",
+   "date": "2026-03",
+   "value": 4.6
+  },
+  {
+   "country": "Australia",
+   "indicator": "cpi",
+   "date": "2026-04",
+   "value": 4.2
+  },
+  {
+   "country": "Australia",
+   "indicator": "cpi",
+   "date": "2026-05",
+   "value": 4.0
+  },
+  {
+   "country": "Australia",
+   "indicator": "cpi",
+   "date": "2026-06",
+   "value": 3.8
+  },
+  {
+   "country": "Australia",
+   "indicator": "cpi",
+   "date": "2026-07",
+   "value": 3.5
+  },
+  {
+   "country": "Australia",
+   "indicator": "cpi",
+   "date": "2026-08",
+   "value": 4.0
+  },
+  {
+   "country": "Australia",
+   "indicator": "cpi",
+   "date": "2026-09",
+   "value": 4.3
+  },
+  {
+   "country": "Australia",
+   "indicator": "cpi",
+   "date": "2026-10",
+   "value": 4.9
+  },
+  {
+   "country": "Australia",
+   "indicator": "rate",
+   "date": "2023-01",
+   "value": 3.1
+  },
+  {
+   "country": "Australia",
+   "indicator": "rate",
+   "date": "2023-02",
+   "value": 3.35
+  },
+  {
+   "country": "Australia",
+   "indicator": "rate",
+   "date": "2023-03",
+   "value": 3.6
+  },
+  {
+   "country": "Australia",
+   "indicator": "rate",
+   "date": "2023-04",
+   "value": 3.6
+  },
+  {
+   "country": "Australia",
+   "indicator": "rate",
+   "date": "2023-05",
+   "value": 3.85
+  },
+  {
+   "country": "Australia",
+   "indicator": "rate",
+   "date": "2023-06",
+   "value": 4.1
+  },
+  {
+   "country": "Australia",
+   "indicator": "rate",
+   "date": "2023-07",
+   "value": 4.1
+  },
+  {
+   "country": "Australia",
+   "indicator": "rate",
+   "date": "2023-08",
+   "value": 4.1
+  },
+  {
+   "country": "Australia",
+   "indicator": "rate",
+   "date": "2023-09",
+   "value": 4.1
+  },
+  {
+   "country": "Australia",
+   "indicator": "rate",
+   "date": "2023-10",
+   "value": 4.1
+  },
+  {
+   "country": "Australia",
+   "indicator": "rate",
+   "date": "2023-11",
+   "value": 4.35
+  },
+  {
+   "country": "Australia",
+   "indicator": "rate",
+   "date": "2023-12",
+   "value": 4.35
+  },
+  {
+   "country": "Australia",
+   "indicator": "rate",
+   "date": "2024-01",
+   "value": 4.35
+  },
+  {
+   "country": "Australia",
+   "indicator": "rate",
+   "date": "2024-02",
+   "value": 4.35
+  },
+  {
+   "country": "Australia",
+   "indicator": "rate",
+   "date": "2024-03",
+   "value": 4.35
+  },
+  {
+   "country": "Australia",
+   "indicator": "rate",
+   "date": "2024-04",
+   "value": 4.35
+  },
+  {
+   "country": "Australia",
+   "indicator": "rate",
+   "date": "2024-05",
+   "value": 4.35
+  },
+  {
+   "country": "Australia",
+   "indicator": "rate",
+   "date": "2024-06",
+   "value": 4.35
+  },
+  {
+   "country": "Australia",
+   "indicator": "rate",
+   "date": "2024-07",
+   "value": 4.35
+  },
+  {
+   "country": "Australia",
+   "indicator": "rate",
+   "date": "2024-08",
+   "value": 4.35
+  },
+  {
+   "country": "Australia",
+   "indicator": "rate",
+   "date": "2024-09",
+   "value": 4.35
+  },
+  {
+   "country": "Australia",
+   "indicator": "rate",
+   "date": "2024-10",
+   "value": 4.35
+  },
+  {
+   "country": "Australia",
+   "indicator": "rate",
+   "date": "2024-11",
+   "value": 4.35
+  },
+  {
+   "country": "Australia",
+   "indicator": "rate",
+   "date": "2024-12",
+   "value": 4.35
+  },
+  {
+   "country": "Australia",
+   "indicator": "rate",
+   "date": "2025-01",
+   "value": 4.35
+  },
+  {
+   "country": "Australia",
+   "indicator": "rate",
+   "date": "2025-02",
+   "value": 4.1
+  },
+  {
+   "country": "Australia",
+   "indicator": "rate",
+   "date": "2025-03",
+   "value": 4.1
+  },
+  {
+   "country": "Australia",
+   "indicator": "rate",
+   "date": "2025-04",
+   "value": 4.1
+  },
+  {
+   "country": "Australia",
+   "indicator": "rate",
+   "date": "2025-05",
+   "value": 3.85
+  },
+  {
+   "country": "Australia",
+   "indicator": "rate",
+   "date": "2025-06",
+   "value": 3.85
+  },
+  {
+   "country": "Australia",
+   "indicator": "rate",
+   "date": "2025-07",
+   "value": 3.85
+  },
+  {
+   "country": "Australia",
+   "indicator": "rate",
+   "date": "2025-08",
+   "value": 3.6
+  },
+  {
+   "country": "Australia",
+   "indicator": "rate",
+   "date": "2025-09",
+   "value": 3.6
+  },
+  {
+   "country": "Australia",
+   "indicator": "rate",
+   "date": "2025-10",
+   "value": 3.6
+  },
+  {
+   "country": "Australia",
+   "indicator": "rate",
+   "date": "2025-11",
+   "value": 3.6
+  },
+  {
+   "country": "Australia",
+   "indicator": "rate",
+   "date": "2025-12",
+   "value": 3.6
+  },
+  {
+   "country": "Australia",
+   "indicator": "rate",
+   "date": "2026-01",
+   "value": 3.6
+  },
+  {
+   "country": "Australia",
+   "indicator": "rate",
+   "date": "2026-02",
+   "value": 3.85
+  },
+  {
+   "country": "Australia",
+   "indicator": "rate",
+   "date": "2026-03",
+   "value": 4.1
+  },
+  {
+   "country": "Australia",
+   "indicator": "rate",
+   "date": "2026-04",
+   "value": 4.1
+  },
+  {
+   "country": "Australia",
+   "indicator": "rate",
+   "date": "2026-05",
+   "value": 4.35
+  },
+  {
+   "country": "Australia",
+   "indicator": "rate",
+   "date": "2026-06",
+   "value": 4.35
+  },
+  {
+   "country": "Australia",
+   "indicator": "rate",
+   "date": "2026-07",
+   "value": 4.35
+  },
+  {
+   "country": "Australia",
+   "indicator": "rate",
+   "date": "2026-08",
+   "value": 4.35
+  },
+  {
+   "country": "Australia",
+   "indicator": "rate",
+   "date": "2026-09",
+   "value": 4.6
+  },
+  {
+   "country": "Australia",
+   "indicator": "rate",
+   "date": "2026-10",
+   "value": 4.6
+  },
+  {
+   "country": "Australia",
+   "indicator": "rate",
+   "date": "2026-11",
+   "value": 4.85
+  },
+  {
+   "country": "Australia",
+   "indicator": "rate",
+   "date": "2026-12",
+   "value": 4.85
+  },
+  {
+   "country": "Australia",
+   "indicator": "unemp",
+   "date": "2023-01",
+   "value": 3.7
+  },
+  {
+   "country": "Australia",
+   "indicator": "unemp",
+   "date": "2023-02",
+   "value": 3.6
+  },
+  {
+   "country": "Australia",
+   "indicator": "unemp",
+   "date": "2023-03",
+   "value": 3.6
+  },
+  {
+   "country": "Australia",
+   "indicator": "unemp",
+   "date": "2023-04",
+   "value": 3.7
+  },
+  {
+   "country": "Australia",
+   "indicator": "unemp",
+   "date": "2023-05",
+   "value": 3.6
+  },
+  {
+   "country": "Australia",
+   "indicator": "unemp",
+   "date": "2023-06",
+   "value": 3.5
+  },
+  {
+   "country": "Australia",
+   "indicator": "unemp",
+   "date": "2023-07",
+   "value": 3.7
+  },
+  {
+   "country": "Australia",
+   "indicator": "unemp",
+   "date": "2023-08",
+   "value": 3.7
+  },
+  {
+   "country": "Australia",
+   "indicator": "unemp",
+   "date": "2023-09",
+   "value": 3.6
+  },
+  {
+   "country": "Australia",
+   "indicator": "unemp",
+   "date": "2023-10",
+   "value": 3.8
+  },
+  {
+   "country": "Australia",
+   "indicator": "unemp",
+   "date": "2023-11",
+   "value": 3.9
+  },
+  {
+   "country": "Australia",
+   "indicator": "unemp",
+   "date": "2023-12",
+   "value": 4.0
+  },
+  {
+   "country": "Australia",
+   "indicator": "unemp",
+   "date": "2024-01",
+   "value": 4.1
+  },
+  {
+   "country": "Australia",
+   "indicator": "unemp",
+   "date": "2024-02",
+   "value": 3.7
+  },
+  {
+   "country": "Australia",
+   "indicator": "unemp",
+   "date": "2024-03",
+   "value": 3.9
+  },
+  {
+   "country": "Australia",
+   "indicator": "unemp",
+   "date": "2024-04",
+   "value": 4.1
+  },
+  {
+   "country": "Australia",
+   "indicator": "unemp",
+   "date": "2024-05",
+   "value": 4.0
+  },
+  {
+   "country": "Australia",
+   "indicator": "unemp",
+   "date": "2024-06",
+   "value": 4.0
+  },
+  {
+   "country": "Australia",
+   "indicator": "unemp",
+   "date": "2024-07",
+   "value": 4.2
+  },
+  {
+   "country": "Australia",
+   "indicator": "unemp",
+   "date": "2024-08",
+   "value": 4.1
+  },
+  {
+   "country": "Australia",
+   "indicator": "unemp",
+   "date": "2024-09",
+   "value": 4.0
+  },
+  {
+   "country": "Australia",
+   "indicator": "unemp",
+   "date": "2024-10",
+   "value": 4.1
+  },
+  {
+   "country": "Australia",
+   "indicator": "unemp",
+   "date": "2024-11",
+   "value": 3.9
+  },
+  {
+   "country": "Australia",
+   "indicator": "unemp",
+   "date": "2024-12",
+   "value": 4.0
+  },
+  {
+   "country": "Australia",
+   "indicator": "unemp",
+   "date": "2025-01",
+   "value": 4.1
+  },
+  {
+   "country": "Australia",
+   "indicator": "unemp",
+   "date": "2025-02",
+   "value": 4.1
+  },
+  {
+   "country": "Australia",
+   "indicator": "unemp",
+   "date": "2025-03",
+   "value": 4.1
+  },
+  {
+   "country": "Australia",
+   "indicator": "unemp",
+   "date": "2025-04",
+   "value": 4.1
+  },
+  {
+   "country": "Australia",
+   "indicator": "unemp",
+   "date": "2025-05",
+   "value": 4.1
+  },
+  {
+   "country": "Australia",
+   "indicator": "unemp",
+   "date": "2025-06",
+   "value": 4.3
+  },
+  {
+   "country": "Australia",
+   "indicator": "unemp",
+   "date": "2025-07",
+   "value": 4.3
+  },
+  {
+   "country": "Australia",
+   "indicator": "unemp",
+   "date": "2025-08",
+   "value": 4.2
+  },
+  {
+   "country": "Australia",
+   "indicator": "unemp",
+   "date": "2025-09",
+   "value": 4.4
+  },
+  {
+   "country": "Australia",
+   "indicator": "unemp",
+   "date": "2025-10",
+   "value": 4.3
+  },
+  {
+   "country": "Australia",
+   "indicator": "unemp",
+   "date": "2025-11",
+   "value": 4.3
+  },
+  {
+   "country": "Australia",
+   "indicator": "unemp",
+   "date": "2025-12",
+   "value": 4.1
+  },
+  {
+   "country": "Australia",
+   "indicator": "unemp",
+   "date": "2026-01",
+   "value": 4.1
+  },
+  {
+   "country": "Australia",
+   "indicator": "unemp",
+   "date": "2026-02",
+   "value": 4.3
+  },
+  {
+   "country": "Australia",
+   "indicator": "unemp",
+   "date": "2026-03",
+   "value": 4.3
+  },
+  {
+   "country": "Australia",
+   "indicator": "unemp",
+   "date": "2026-04",
+   "value": 4.5
+  },
+  {
+   "country": "Australia",
+   "indicator": "unemp",
+   "date": "2026-05",
+   "value": 4.4
+  },
+  {
+   "country": "Australia",
+   "indicator": "unemp",
+   "date": "2026-06",
+   "value": 4.4
+  },
+  {
+   "country": "Australia",
+   "indicator": "unemp",
+   "date": "2026-07",
+   "value": 4.5
+  },
+  {
+   "country": "Australia",
+   "indicator": "unemp",
+   "date": "2026-08",
+   "value": 4.7
+  },
+  {
+   "country": "Australia",
+   "indicator": "unemp",
+   "date": "2026-09",
+   "value": 4.7
+  },
+  {
+   "country": "Australia",
+   "indicator": "unemp",
+   "date": "2026-10",
+   "value": 4.9
+  },
+  {
+   "country": "Australia",
+   "indicator": "unemp",
+   "date": "2026-11",
+   "value": 4.8
+  },
+  {
+   "country": "China",
+   "indicator": "cpi",
+   "date": "2023-01",
+   "value": 2.1
+  },
+  {
+   "country": "China",
+   "indicator": "cpi",
+   "date": "2023-02",
+   "value": 1.0
+  },
+  {
+   "country": "China",
+   "indicator": "cpi",
+   "date": "2023-03",
+   "value": 0.7
+  },
+  {
+   "country": "China",
+   "indicator": "cpi",
+   "date": "2023-04",
+   "value": 0.1
+  },
+  {
+   "country": "China",
+   "indicator": "cpi",
+   "date": "2023-05",
+   "value": 0.2
+  },
+  {
+   "country": "China",
+   "indicator": "cpi",
+   "date": "2023-06",
+   "value": 0.0
+  },
+  {
+   "country": "China",
+   "indicator": "cpi",
+   "date": "2023-07",
+   "value": -0.3
+  },
+  {
+   "country": "China",
+   "indicator": "cpi",
+   "date": "2023-08",
+   "value": 0.1
+  },
+  {
+   "country": "China",
+   "indicator": "cpi",
+   "date": "2023-09",
+   "value": 0.0
+  },
+  {
+   "country": "China",
+   "indicator": "cpi",
+   "date": "2023-10",
+   "value": -0.2
+  },
+  {
+   "country": "China",
+   "indicator": "cpi",
+   "date": "2023-11",
+   "value": -0.5
+  },
+  {
+   "country": "China",
+   "indicator": "cpi",
+   "date": "2023-12",
+   "value": -0.3
+  },
+  {
+   "country": "China",
+   "indicator": "cpi",
+   "date": "2024-01",
+   "value": -0.8
+  },
+  {
+   "country": "China",
+   "indicator": "cpi",
+   "date": "2024-02",
+   "value": 0.7
+  },
+  {
+   "country": "China",
+   "indicator": "cpi",
+   "date": "2024-03",
+   "value": 0.1
+  },
+  {
+   "country": "China",
+   "indicator": "cpi",
+   "date": "2024-04",
+   "value": 0.3
+  },
+  {
+   "country": "China",
+   "indicator": "cpi",
+   "date": "2024-05",
+   "value": 0.3
+  },
+  {
+   "country": "China",
+   "indicator": "cpi",
+   "date": "2024-06",
+   "value": 0.2
+  },
+  {
+   "country": "China",
+   "indicator": "cpi",
+   "date": "2024-07",
+   "value": 0.5
+  },
+  {
+   "country": "China",
+   "indicator": "cpi",
+   "date": "2024-08",
+   "value": 0.6
+  },
+  {
+   "country": "China",
+   "indicator": "cpi",
+   "date": "2024-09",
+   "value": 0.4
+  },
+  {
+   "country": "China",
+   "indicator": "cpi",
+   "date": "2024-10",
+   "value": 0.3
+  },
+  {
+   "country": "China",
+   "indicator": "cpi",
+   "date": "2024-11",
+   "value": 0.2
+  },
+  {
+   "country": "China",
+   "indicator": "cpi",
+   "date": "2024-12",
+   "value": 0.1
+  },
+  {
+   "country": "China",
+   "indicator": "cpi",
+   "date": "2025-01",
+   "value": 0.5
+  },
+  {
+   "country": "China",
+   "indicator": "cpi",
+   "date": "2025-02",
+   "value": -0.7
+  },
+  {
+   "country": "China",
+   "indicator": "cpi",
+   "date": "2025-03",
+   "value": -0.1
+  },
+  {
+   "country": "China",
+   "indicator": "cpi",
+   "date": "2025-04",
+   "value": -0.1
+  },
+  {
+   "country": "China",
+   "indicator": "cpi",
+   "date": "2025-05",
+   "value": -0.1
+  },
+  {
+   "country": "China",
+   "indicator": "cpi",
+   "date": "2025-06",
+   "value": 0.1
+  },
+  {
+   "country": "China",
+   "indicator": "cpi",
+   "date": "2025-07",
+   "value": 0.0
+  },
+  {
+   "country": "China",
+   "indicator": "cpi",
+   "date": "2025-08",
+   "value": -0.4
+  },
+  {
+   "country": "China",
+   "indicator": "cpi",
+   "date": "2025-09",
+   "value": -0.3
+  },
+  {
+   "country": "China",
+   "indicator": "cpi",
+   "date": "2025-10",
+   "value": 0.2
+  },
+  {
+   "country": "China",
+   "indicator": "cpi",
+   "date": "2025-11",
+   "value": 0.7
+  },
+  {
+   "country": "China",
+   "indicator": "cpi",
+   "date": "2025-12",
+   "value": 0.8
+  },
+  {
+   "country": "China",
+   "indicator": "cpi",
+   "date": "2026-01",
+   "value": 0.2
+  },
+  {
+   "country": "China",
+   "indicator": "cpi",
+   "date": "2026-02",
+   "value": 1.3
+  },
+  {
+   "country": "China",
+   "indicator": "cpi",
+   "date": "2026-03",
+   "value": 1.0
+  },
+  {
+   "country": "China",
+   "indicator": "cpi",
+   "date": "2026-04",
+   "value": 1.2
+  },
+  {
+   "country": "China",
+   "indicator": "cpi",
+   "date": "2026-05",
+   "value": 1.2
+  },
+  {
+   "country": "China",
+   "indicator": "cpi",
+   "date": "2026-06",
+   "value": 1.0
+  },
+  {
+   "country": "China",
+   "indicator": "cpi",
+   "date": "2026-07",
+   "value": 0.5
+  },
+  {
+   "country": "China",
+   "indicator": "cpi",
+   "date": "2026-08",
+   "value": 0.8
+  },
+  {
+   "country": "China",
+   "indicator": "cpi",
+   "date": "2026-09",
+   "value": 0.9
+  },
+  {
+   "country": "China",
+   "indicator": "cpi",
+   "date": "2026-10",
+   "value": 0.7
+  },
+  {
+   "country": "China",
+   "indicator": "cpi",
+   "date": "2026-11",
+   "value": 0.6
+  },
+  {
+   "country": "China",
+   "indicator": "rate",
+   "date": "2023-01",
+   "value": 3.65
+  },
+  {
+   "country": "China",
+   "indicator": "rate",
+   "date": "2023-02",
+   "value": 3.65
+  },
+  {
+   "country": "China",
+   "indicator": "rate",
+   "date": "2023-03",
+   "value": 3.65
+  },
+  {
+   "country": "China",
+   "indicator": "rate",
+   "date": "2023-04",
+   "value": 3.65
+  },
+  {
+   "country": "China",
+   "indicator": "rate",
+   "date": "2023-05",
+   "value": 3.65
+  },
+  {
+   "country": "China",
+   "indicator": "rate",
+   "date": "2023-06",
+   "value": 3.55
+  },
+  {
+   "country": "China",
+   "indicator": "rate",
+   "date": "2023-07",
+   "value": 3.55
+  },
+  {
+   "country": "China",
+   "indicator": "rate",
+   "date": "2023-08",
+   "value": 3.45
+  },
+  {
+   "country": "China",
+   "indicator": "rate",
+   "date": "2023-09",
+   "value": 3.45
+  },
+  {
+   "country": "China",
+   "indicator": "rate",
+   "date": "2023-10",
+   "value": 3.45
+  },
+  {
+   "country": "China",
+   "indicator": "rate",
+   "date": "2023-11",
+   "value": 3.45
+  },
+  {
+   "country": "China",
+   "indicator": "rate",
+   "date": "2023-12",
+   "value": 3.45
+  },
+  {
+   "country": "China",
+   "indicator": "rate",
+   "date": "2024-01",
+   "value": 3.45
+  },
+  {
+   "country": "China",
+   "indicator": "rate",
+   "date": "2024-02",
+   "value": 3.45
+  },
+  {
+   "country": "China",
+   "indicator": "rate",
+   "date": "2024-03",
+   "value": 3.45
+  },
+  {
+   "country": "China",
+   "indicator": "rate",
+   "date": "2024-04",
+   "value": 3.45
+  },
+  {
+   "country": "China",
+   "indicator": "rate",
+   "date": "2024-05",
+   "value": 3.45
+  },
+  {
+   "country": "China",
+   "indicator": "rate",
+   "date": "2024-06",
+   "value": 3.45
+  },
+  {
+   "country": "China",
+   "indicator": "rate",
+   "date": "2024-07",
+   "value": 3.35
+  },
+  {
+   "country": "China",
+   "indicator": "rate",
+   "date": "2024-08",
+   "value": 3.35
+  },
+  {
+   "country": "China",
+   "indicator": "rate",
+   "date": "2024-09",
+   "value": 3.35
+  },
+  {
+   "country": "China",
+   "indicator": "rate",
+   "date": "2024-10",
+   "value": 3.1
+  },
+  {
+   "country": "China",
+   "indicator": "rate",
+   "date": "2024-11",
+   "value": 3.1
+  },
+  {
+   "country": "China",
+   "indicator": "rate",
+   "date": "2024-12",
+   "value": 3.1
+  },
+  {
+   "country": "China",
+   "indicator": "rate",
+   "date": "2025-01",
+   "value": 3.1
+  },
+  {
+   "country": "China",
+   "indicator": "rate",
+   "date": "2025-02",
+   "value": 3.1
+  },
+  {
+   "country": "China",
+   "indicator": "rate",
+   "date": "2025-03",
+   "value": 3.1
+  },
+  {
+   "country": "China",
+   "indicator": "rate",
+   "date": "2025-04",
+   "value": 3.1
+  },
+  {
+   "country": "China",
+   "indicator": "rate",
+   "date": "2025-05",
+   "value": 3.0
+  },
+  {
+   "country": "China",
+   "indicator": "rate",
+   "date": "2025-06",
+   "value": 3.0
+  },
+  {
+   "country": "China",
+   "indicator": "rate",
+   "date": "2025-07",
+   "value": 3.0
+  },
+  {
+   "country": "China",
+   "indicator": "rate",
+   "date": "2025-08",
+   "value": 3.0
+  },
+  {
+   "country": "China",
+   "indicator": "rate",
+   "date": "2025-09",
+   "value": 3.0
+  },
+  {
+   "country": "China",
+   "indicator": "rate",
+   "date": "2025-10",
+   "value": 3.0
+  },
+  {
+   "country": "China",
+   "indicator": "rate",
+   "date": "2025-11",
+   "value": 3.0
+  },
+  {
+   "country": "China",
+   "indicator": "rate",
+   "date": "2025-12",
+   "value": 3.0
+  },
+  {
+   "country": "China",
+   "indicator": "rate",
+   "date": "2026-01",
+   "value": 3.0
+  },
+  {
+   "country": "China",
+   "indicator": "rate",
+   "date": "2026-02",
+   "value": 3.0
+  },
+  {
+   "country": "China",
+   "indicator": "rate",
+   "date": "2026-03",
+   "value": 3.0
+  },
+  {
+   "country": "China",
+   "indicator": "rate",
+   "date": "2026-04",
+   "value": 3.0
+  },
+  {
+   "country": "China",
+   "indicator": "rate",
+   "date": "2026-05",
+   "value": 3.0
+  },
+  {
+   "country": "China",
+   "indicator": "rate",
+   "date": "2026-06",
+   "value": 3.0
+  },
+  {
+   "country": "China",
+   "indicator": "rate",
+   "date": "2026-07",
+   "value": 3.0
+  },
+  {
+   "country": "China",
+   "indicator": "rate",
+   "date": "2026-08",
+   "value": 3.0
+  },
+  {
+   "country": "China",
+   "indicator": "rate",
+   "date": "2026-09",
+   "value": 3.0
+  },
+  {
+   "country": "China",
+   "indicator": "rate",
+   "date": "2026-10",
+   "value": 3.0
+  },
+  {
+   "country": "China",
+   "indicator": "rate",
+   "date": "2026-11",
+   "value": 3.0
+  },
+  {
+   "country": "China",
+   "indicator": "rate",
+   "date": "2026-12",
+   "value": 3.0
+  },
+  {
+   "country": "France",
+   "indicator": "cpi",
+   "date": "2023-01",
+   "value": 7.0
+  },
+  {
+   "country": "France",
+   "indicator": "cpi",
+   "date": "2023-02",
+   "value": 7.3
+  },
+  {
+   "country": "France",
+   "indicator": "cpi",
+   "date": "2023-03",
+   "value": 6.7
+  },
+  {
+   "country": "France",
+   "indicator": "cpi",
+   "date": "2023-04",
+   "value": 6.9
+  },
+  {
+   "country": "France",
+   "indicator": "cpi",
+   "date": "2023-05",
+   "value": 6.0
+  },
+  {
+   "country": "France",
+   "indicator": "cpi",
+   "date": "2023-06",
+   "value": 5.3
+  },
+  {
+   "country": "France",
+   "indicator": "cpi",
+   "date": "2023-07",
+   "value": 5.1
+  },
+  {
+   "country": "France",
+   "indicator": "cpi",
+   "date": "2023-08",
+   "value": 5.7
+  },
+  {
+   "country": "France",
+   "indicator": "cpi",
+   "date": "2023-09",
+   "value": 5.7
+  },
+  {
+   "country": "France",
+   "indicator": "cpi",
+   "date": "2023-10",
+   "value": 4.5
+  },
+  {
+   "country": "France",
+   "indicator": "cpi",
+   "date": "2023-11",
+   "value": 3.9
+  },
+  {
+   "country": "France",
+   "indicator": "cpi",
+   "date": "2023-12",
+   "value": 4.1
+  },
+  {
+   "country": "France",
+   "indicator": "cpi",
+   "date": "2024-01",
+   "value": 3.4
+  },
+  {
+   "country": "France",
+   "indicator": "cpi",
+   "date": "2024-02",
+   "value": 3.2
+  },
+  {
+   "country": "France",
+   "indicator": "cpi",
+   "date": "2024-03",
+   "value": 2.4
+  },
+  {
+   "country": "France",
+   "indicator": "cpi",
+   "date": "2024-04",
+   "value": 2.4
+  },
+  {
+   "country": "France",
+   "indicator": "cpi",
+   "date": "2024-05",
+   "value": 2.6
+  },
+  {
+   "country": "France",
+   "indicator": "cpi",
+   "date": "2024-06",
+   "value": 2.5
+  },
+  {
+   "country": "France",
+   "indicator": "cpi",
+   "date": "2024-07",
+   "value": 2.7
+  },
+  {
+   "country": "France",
+   "indicator": "cpi",
+   "date": "2024-08",
+   "value": 2.2
+  },
+  {
+   "country": "France",
+   "indicator": "cpi",
+   "date": "2024-09",
+   "value": 1.4
+  },
+  {
+   "country": "France",
+   "indicator": "cpi",
+   "date": "2024-10",
+   "value": 1.6
+  },
+  {
+   "country": "France",
+   "indicator": "cpi",
+   "date": "2024-11",
+   "value": 1.7
+  },
+  {
+   "country": "France",
+   "indicator": "cpi",
+   "date": "2024-12",
+   "value": 1.8
+  },
+  {
+   "country": "France",
+   "indicator": "cpi",
+   "date": "2025-01",
+   "value": 1.8
+  },
+  {
+   "country": "France",
+   "indicator": "cpi",
+   "date": "2025-02",
+   "value": 0.9
+  },
+  {
+   "country": "France",
+   "indicator": "cpi",
+   "date": "2025-03",
+   "value": 0.9
+  },
+  {
+   "country": "France",
+   "indicator": "cpi",
+   "date": "2025-04",
+   "value": 0.9
+  },
+  {
+   "country": "France",
+   "indicator": "cpi",
+   "date": "2025-05",
+   "value": 0.6
+  },
+  {
+   "country": "France",
+   "indicator": "cpi",
+   "date": "2025-06",
+   "value": 0.9
+  },
+  {
+   "country": "France",
+   "indicator": "cpi",
+   "date": "2025-07",
+   "value": 0.9
+  },
+  {
+   "country": "France",
+   "indicator": "cpi",
+   "date": "2025-08",
+   "value": 0.8
+  },
+  {
+   "country": "France",
+   "indicator": "cpi",
+   "date": "2025-09",
+   "value": 1.1
+  },
+  {
+   "country": "France",
+   "indicator": "cpi",
+   "date": "2025-10",
+   "value": 0.8
+  },
+  {
+   "country": "France",
+   "indicator": "cpi",
+   "date": "2025-11",
+   "value": 0.8
+  },
+  {
+   "country": "France",
+   "indicator": "cpi",
+   "date": "2025-12",
+   "value": 0.7
+  },
+  {
+   "country": "France",
+   "indicator": "cpi",
+   "date": "2026-01",
+   "value": 0.4
+  },
+  {
+   "country": "France",
+   "indicator": "cpi",
+   "date": "2026-02",
+   "value": 1.1
+  },
+  {
+   "country": "France",
+   "indicator": "cpi",
+   "date": "2026-03",
+   "value": 2.0
+  },
+  {
+   "country": "France",
+   "indicator": "cpi",
+   "date": "2026-04",
+   "value": 2.5
+  },
+  {
+   "country": "France",
+   "indicator": "cpi",
+   "date": "2026-05",
+   "value": 2.8
+  },
+  {
+   "country": "France",
+   "indicator": "cpi",
+   "date": "2026-06",
+   "value": 2.0
+  },
+  {
+   "country": "France",
+   "indicator": "cpi",
+   "date": "2026-07",
+   "value": 2.4
+  },
+  {
+   "country": "France",
+   "indicator": "cpi",
+   "date": "2026-08",
+   "value": 2.6
+  },
+  {
+   "country": "France",
+   "indicator": "cpi",
+   "date": "2026-09",
+   "value": 3.4
+  },
+  {
+   "country": "France",
+   "indicator": "cpi",
+   "date": "2026-10",
+   "value": 3.7
+  },
+  {
+   "country": "France",
+   "indicator": "cpi",
+   "date": "2026-11",
+   "value": 3.1
+  },
+  {
+   "country": "France",
+   "indicator": "rate",
+   "date": "2023-01",
+   "value": 2.0
+  },
+  {
+   "country": "France",
+   "indicator": "rate",
+   "date": "2023-02",
+   "value": 2.5
+  },
+  {
+   "country": "France",
+   "indicator": "rate",
+   "date": "2023-03",
+   "value": 3.0
+  },
+  {
+   "country": "France",
+   "indicator": "rate",
+   "date": "2023-04",
+   "value": 3.0
+  },
+  {
+   "country": "France",
+   "indicator": "rate",
+   "date": "2023-05",
+   "value": 3.25
+  },
+  {
+   "country": "France",
+   "indicator": "rate",
+   "date": "2023-06",
+   "value": 3.5
+  },
+  {
+   "country": "France",
+   "indicator": "rate",
+   "date": "2023-07",
+   "value": 3.5
+  },
+  {
+   "country": "France",
+   "indicator": "rate",
+   "date": "2023-08",
+   "value": 3.75
+  },
+  {
+   "country": "France",
+   "indicator": "rate",
+   "date": "2023-09",
+   "value": 4.0
+  },
+  {
+   "country": "France",
+   "indicator": "rate",
+   "date": "2023-10",
+   "value": 4.0
+  },
+  {
+   "country": "France",
+   "indicator": "rate",
+   "date": "2023-11",
+   "value": 4.0
+  },
+  {
+   "country": "France",
+   "indicator": "rate",
+   "date": "2023-12",
+   "value": 4.0
+  },
+  {
+   "country": "France",
+   "indicator": "rate",
+   "date": "2024-01",
+   "value": 4.0
+  },
+  {
+   "country": "France",
+   "indicator": "rate",
+   "date": "2024-02",
+   "value": 4.0
+  },
+  {
+   "country": "France",
+   "indicator": "rate",
+   "date": "2024-03",
+   "value": 4.0
+  },
+  {
+   "country": "France",
+   "indicator": "rate",
+   "date": "2024-04",
+   "value": 4.0
+  },
+  {
+   "country": "France",
+   "indicator": "rate",
+   "date": "2024-05",
+   "value": 4.0
+  },
+  {
+   "country": "France",
+   "indicator": "rate",
+   "date": "2024-06",
+   "value": 3.75
+  },
+  {
+   "country": "France",
+   "indicator": "rate",
+   "date": "2024-07",
+   "value": 3.75
+  },
+  {
+   "country": "France",
+   "indicator": "rate",
+   "date": "2024-08",
+   "value": 3.75
+  },
+  {
+   "country": "France",
+   "indicator": "rate",
+   "date": "2024-09",
+   "value": 3.5
+  },
+  {
+   "country": "France",
+   "indicator": "rate",
+   "date": "2024-10",
+   "value": 3.25
+  },
+  {
+   "country": "France",
+   "indicator": "rate",
+   "date": "2024-11",
+   "value": 3.25
+  },
+  {
+   "country": "France",
+   "indicator": "rate",
+   "date": "2024-12",
+   "value": 3.0
+  },
+  {
+   "country": "France",
+   "indicator": "rate",
+   "date": "2025-01",
+   "value": 3.0
+  },
+  {
+   "country": "France",
+   "indicator": "rate",
+   "date": "2025-02",
+   "value": 2.75
+  },
+  {
+   "country": "France",
+   "indicator": "rate",
+   "date": "2025-03",
+   "value": 2.5
+  },
+  {
+   "country": "France",
+   "indicator": "rate",
+   "date": "2025-04",
+   "value": 2.25
+  },
+  {
+   "country": "France",
+   "indicator": "rate",
+   "date": "2025-05",
+   "value": 2.25
+  },
+  {
+   "country": "France",
+   "indicator": "rate",
+   "date": "2025-06",
+   "value": 2.0
+  },
+  {
+   "country": "France",
+   "indicator": "rate",
+   "date": "2025-07",
+   "value": 2.0
+  },
+  {
+   "country": "France",
+   "indicator": "rate",
+   "date": "2025-08",
+   "value": 2.0
+  },
+  {
+   "country": "France",
+   "indicator": "rate",
+   "date": "2025-09",
+   "value": 2.0
+  },
+  {
+   "country": "France",
+   "indicator": "rate",
+   "date": "2025-10",
+   "value": 2.0
+  },
+  {
+   "country": "France",
+   "indicator": "rate",
+   "date": "2025-11",
+   "value": 2.0
+  },
+  {
+   "country": "France",
+   "indicator": "rate",
+   "date": "2025-12",
+   "value": 2.0
+  },
+  {
+   "country": "France",
+   "indicator": "rate",
+   "date": "2026-01",
+   "value": 2.0
+  },
+  {
+   "country": "France",
+   "indicator": "rate",
+   "date": "2026-02",
+   "value": 2.0
+  },
+  {
+   "country": "France",
+   "indicator": "rate",
+   "date": "2026-03",
+   "value": 2.0
+  },
+  {
+   "country": "France",
+   "indicator": "rate",
+   "date": "2026-04",
+   "value": 2.0
+  },
+  {
+   "country": "France",
+   "indicator": "rate",
+   "date": "2026-05",
+   "value": 2.0
+  },
+  {
+   "country": "France",
+   "indicator": "rate",
+   "date": "2026-06",
+   "value": 2.25
+  },
+  {
+   "country": "France",
+   "indicator": "rate",
+   "date": "2026-07",
+   "value": 2.25
+  },
+  {
+   "country": "France",
+   "indicator": "rate",
+   "date": "2026-08",
+   "value": 2.25
+  },
+  {
+   "country": "France",
+   "indicator": "rate",
+   "date": "2026-09",
+   "value": 2.5
+  },
+  {
+   "country": "France",
+   "indicator": "rate",
+   "date": "2026-10",
+   "value": 2.5
+  },
+  {
+   "country": "France",
+   "indicator": "rate",
+   "date": "2026-11",
+   "value": 2.5
+  },
+  {
+   "country": "France",
+   "indicator": "rate",
+   "date": "2026-12",
+   "value": 2.5
+  },
+  {
+   "country": "France",
+   "indicator": "unemp",
+   "date": "2023-01",
+   "value": 7.1
+  },
+  {
+   "country": "France",
+   "indicator": "unemp",
+   "date": "2023-02",
+   "value": 7.1
+  },
+  {
+   "country": "France",
+   "indicator": "unemp",
+   "date": "2023-03",
+   "value": 7.1
+  },
+  {
+   "country": "France",
+   "indicator": "unemp",
+   "date": "2023-04",
+   "value": 7.3
+  },
+  {
+   "country": "France",
+   "indicator": "unemp",
+   "date": "2023-05",
+   "value": 7.3
+  },
+  {
+   "country": "France",
+   "indicator": "unemp",
+   "date": "2023-06",
+   "value": 7.4
+  },
+  {
+   "country": "France",
+   "indicator": "unemp",
+   "date": "2023-07",
+   "value": 7.5
+  },
+  {
+   "country": "France",
+   "indicator": "unemp",
+   "date": "2023-08",
+   "value": 7.5
+  },
+  {
+   "country": "France",
+   "indicator": "unemp",
+   "date": "2023-09",
+   "value": 7.4
+  },
+  {
+   "country": "France",
+   "indicator": "unemp",
+   "date": "2023-10",
+   "value": 7.5
+  },
+  {
+   "country": "France",
+   "indicator": "unemp",
+   "date": "2023-11",
+   "value": 7.6
+  },
+  {
+   "country": "France",
+   "indicator": "unemp",
+   "date": "2023-12",
+   "value": 7.7
+  },
+  {
+   "country": "France",
+   "indicator": "unemp",
+   "date": "2024-01",
+   "value": 7.6
+  },
+  {
+   "country": "France",
+   "indicator": "unemp",
+   "date": "2024-02",
+   "value": 7.5
+  },
+  {
+   "country": "France",
+   "indicator": "unemp",
+   "date": "2024-03",
+   "value": 7.4
+  },
+  {
+   "country": "France",
+   "indicator": "unemp",
+   "date": "2024-04",
+   "value": 7.3
+  },
+  {
+   "country": "France",
+   "indicator": "unemp",
+   "date": "2024-05",
+   "value": 7.4
+  },
+  {
+   "country": "France",
+   "indicator": "unemp",
+   "date": "2024-06",
+   "value": 7.5
+  },
+  {
+   "country": "France",
+   "indicator": "unemp",
+   "date": "2024-07",
+   "value": 7.5
+  },
+  {
+   "country": "France",
+   "indicator": "unemp",
+   "date": "2024-08",
+   "value": 7.5
+  },
+  {
+   "country": "France",
+   "indicator": "unemp",
+   "date": "2024-09",
+   "value": 7.5
+  },
+  {
+   "country": "France",
+   "indicator": "unemp",
+   "date": "2024-10",
+   "value": 7.4
+  },
+  {
+   "country": "France",
+   "indicator": "unemp",
+   "date": "2024-11",
+   "value": 7.3
+  },
+  {
+   "country": "France",
+   "indicator": "unemp",
+   "date": "2024-12",
+   "value": 7.3
+  },
+  {
+   "country": "France",
+   "indicator": "unemp",
+   "date": "2025-01",
+   "value": 7.3
+  },
+  {
+   "country": "France",
+   "indicator": "unemp",
+   "date": "2025-02",
+   "value": 7.5
+  },
+  {
+   "country": "France",
+   "indicator": "unemp",
+   "date": "2025-03",
+   "value": 7.6
+  },
+  {
+   "country": "France",
+   "indicator": "unemp",
+   "date": "2025-04",
+   "value": 7.5
+  },
+  {
+   "country": "France",
+   "indicator": "unemp",
+   "date": "2025-05",
+   "value": 7.6
+  },
+  {
+   "country": "France",
+   "indicator": "unemp",
+   "date": "2025-06",
+   "value": 7.7
+  },
+  {
+   "country": "France",
+   "indicator": "unemp",
+   "date": "2025-07",
+   "value": 7.8
+  },
+  {
+   "country": "France",
+   "indicator": "unemp",
+   "date": "2025-08",
+   "value": 7.8
+  },
+  {
+   "country": "France",
+   "indicator": "unemp",
+   "date": "2025-09",
+   "value": 7.9
+  },
+  {
+   "country": "France",
+   "indicator": "unemp",
+   "date": "2025-10",
+   "value": 8.0
+  },
+  {
+   "country": "France",
+   "indicator": "unemp",
+   "date": "2025-11",
+   "value": 7.9
+  },
+  {
+   "country": "France",
+   "indicator": "unemp",
+   "date": "2025-12",
+   "value": 8.0
+  },
+  {
+   "country": "France",
+   "indicator": "unemp",
+   "date": "2026-01",
+   "value": 8.0
+  },
+  {
+   "country": "France",
+   "indicator": "unemp",
+   "date": "2026-02",
+   "value": 8.2
+  },
+  {
+   "country": "France",
+   "indicator": "unemp",
+   "date": "2026-03",
+   "value": 8.2
+  },
+  {
+   "country": "France",
+   "indicator": "unemp",
+   "date": "2026-04",
+   "value": 8.3
+  },
+  {
+   "country": "France",
+   "indicator": "unemp",
+   "date": "2026-05",
+   "value": 8.4
+  },
+  {
+   "country": "France",
+   "indicator": "unemp",
+   "date": "2026-06",
+   "value": 8.3
+  },
+  {
+   "country": "France",
+   "indicator": "unemp",
+   "date": "2026-07",
+   "value": 8.3
+  },
+  {
+   "country": "France",
+   "indicator": "unemp",
+   "date": "2026-08",
+   "value": 8.3
+  },
+  {
+   "country": "France",
+   "indicator": "unemp",
+   "date": "2026-09",
+   "value": 8.5
+  },
+  {
+   "country": "Japan",
+   "indicator": "cpi",
+   "date": "2025-10",
+   "value": 3.0
+  },
+  {
+   "country": "Japan",
+   "indicator": "cpi",
+   "date": "2025-11",
+   "value": 2.9
+  },
+  {
+   "country": "Japan",
+   "indicator": "cpi",
+   "date": "2025-12",
+   "value": 2.1
+  },
+  {
+   "country": "Japan",
+   "indicator": "cpi",
+   "date": "2026-01",
+   "value": 1.5
+  },
+  {
+   "country": "Japan",
+   "indicator": "cpi",
+   "date": "2026-02",
+   "value": 1.3
+  },
+  {
+   "country": "Japan",
+   "indicator": "cpi",
+   "date": "2026-03",
+   "value": 1.5
+  },
+  {
+   "country": "Japan",
+   "indicator": "cpi",
+   "date": "2026-04",
+   "value": 1.4
+  },
+  {
+   "country": "Japan",
+   "indicator": "cpi",
+   "date": "2026-05",
+   "value": 1.5
+  },
+  {
+   "country": "Japan",
+   "indicator": "cpi",
+   "date": "2026-06",
+   "value": 1.6
+  },
+  {
+   "country": "Japan",
+   "indicator": "cpi",
+   "date": "2026-07",
+   "value": 1.9
+  },
+  {
+   "country": "Japan",
+   "indicator": "cpi",
+   "date": "2026-08",
+   "value": 1.9
+  },
+  {
+   "country": "Japan",
+   "indicator": "cpi",
+   "date": "2026-09",
+   "value": 2.1
+  },
+  {
+   "country": "Japan",
+   "indicator": "cpi",
+   "date": "2026-10",
+   "value": 2.3
+  },
+  {
+   "country": "Japan",
+   "indicator": "rate",
+   "date": "2023-01",
+   "value": -0.1
+  },
+  {
+   "country": "Japan",
+   "indicator": "rate",
+   "date": "2023-02",
+   "value": -0.1
+  },
+  {
+   "country": "Japan",
+   "indicator": "rate",
+   "date": "2023-03",
+   "value": -0.1
+  },
+  {
+   "country": "Japan",
+   "indicator": "rate",
+   "date": "2023-04",
+   "value": -0.1
+  },
+  {
+   "country": "Japan",
+   "indicator": "rate",
+   "date": "2023-05",
+   "value": -0.1
+  },
+  {
+   "country": "Japan",
+   "indicator": "rate",
+   "date": "2023-06",
+   "value": -0.1
+  },
+  {
+   "country": "Japan",
+   "indicator": "rate",
+   "date": "2023-07",
+   "value": -0.1
+  },
+  {
+   "country": "Japan",
+   "indicator": "rate",
+   "date": "2023-08",
+   "value": -0.1
+  },
+  {
+   "country": "Japan",
+   "indicator": "rate",
+   "date": "2023-09",
+   "value": -0.1
+  },
+  {
+   "country": "Japan",
+   "indicator": "rate",
+   "date": "2023-10",
+   "value": -0.1
+  },
+  {
+   "country": "Japan",
+   "indicator": "rate",
+   "date": "2023-11",
+   "value": -0.1
+  },
+  {
+   "country": "Japan",
+   "indicator": "rate",
+   "date": "2023-12",
+   "value": -0.1
+  },
+  {
+   "country": "Japan",
+   "indicator": "rate",
+   "date": "2024-01",
+   "value": -0.1
+  },
+  {
+   "country": "Japan",
+   "indicator": "rate",
+   "date": "2024-02",
+   "value": -0.1
+  },
+  {
+   "country": "Japan",
+   "indicator": "rate",
+   "date": "2024-03",
+   "value": 0.05
+  },
+  {
+   "country": "Japan",
+   "indicator": "rate",
+   "date": "2024-04",
+   "value": 0.05
+  },
+  {
+   "country": "Japan",
+   "indicator": "rate",
+   "date": "2024-05",
+   "value": 0.05
+  },
+  {
+   "country": "Japan",
+   "indicator": "rate",
+   "date": "2024-06",
+   "value": 0.05
+  },
+  {
+   "country": "Japan",
+   "indicator": "rate",
+   "date": "2024-07",
+   "value": 0.25
+  },
+  {
+   "country": "Japan",
+   "indicator": "rate",
+   "date": "2024-08",
+   "value": 0.25
+  },
+  {
+   "country": "Japan",
+   "indicator": "rate",
+   "date": "2024-09",
+   "value": 0.25
+  },
+  {
+   "country": "Japan",
+   "indicator": "rate",
+   "date": "2024-10",
+   "value": 0.25
+  },
+  {
+   "country": "Japan",
+   "indicator": "rate",
+   "date": "2024-11",
+   "value": 0.25
+  },
+  {
+   "country": "Japan",
+   "indicator": "rate",
+   "date": "2024-12",
+   "value": 0.25
+  },
+  {
+   "country": "Japan",
+   "indicator": "rate",
+   "date": "2025-01",
+   "value": 0.5
+  },
+  {
+   "country": "Japan",
+   "indicator": "rate",
+   "date": "2025-02",
+   "value": 0.5
+  },
+  {
+   "country": "Japan",
+   "indicator": "rate",
+   "date": "2025-03",
+   "value": 0.5
+  },
+  {
+   "country": "Japan",
+   "indicator": "rate",
+   "date": "2025-04",
+   "value": 0.5
+  },
+  {
+   "country": "Japan",
+   "indicator": "rate",
+   "date": "2025-05",
+   "value": 0.5
+  },
+  {
+   "country": "Japan",
+   "indicator": "rate",
+   "date": "2025-06",
+   "value": 0.5
+  },
+  {
+   "country": "Japan",
+   "indicator": "rate",
+   "date": "2025-07",
+   "value": 0.5
+  },
+  {
+   "country": "Japan",
+   "indicator": "rate",
+   "date": "2025-08",
+   "value": 0.5
+  },
+  {
+   "country": "Japan",
+   "indicator": "rate",
+   "date": "2025-09",
+   "value": 0.5
+  },
+  {
+   "country": "Japan",
+   "indicator": "rate",
+   "date": "2025-10",
+   "value": 0.5
+  },
+  {
+   "country": "Japan",
+   "indicator": "rate",
+   "date": "2025-11",
+   "value": 0.5
+  },
+  {
+   "country": "Japan",
+   "indicator": "rate",
+   "date": "2025-12",
+   "value": 0.75
+  },
+  {
+   "country": "Japan",
+   "indicator": "rate",
+   "date": "2026-01",
+   "value": 0.75
+  },
+  {
+   "country": "Japan",
+   "indicator": "rate",
+   "date": "2026-02",
+   "value": 0.75
+  },
+  {
+   "country": "Japan",
+   "indicator": "rate",
+   "date": "2026-03",
+   "value": 0.75
+  },
+  {
+   "country": "Japan",
+   "indicator": "rate",
+   "date": "2026-04",
+   "value": 0.75
+  },
+  {
+   "country": "Japan",
+   "indicator": "rate",
+   "date": "2026-05",
+   "value": 0.75
+  },
+  {
+   "country": "Japan",
+   "indicator": "rate",
+   "date": "2026-06",
+   "value": 1.0
+  },
+  {
+   "country": "Japan",
+   "indicator": "rate",
+   "date": "2026-07",
+   "value": 1.0
+  },
+  {
+   "country": "Japan",
+   "indicator": "rate",
+   "date": "2026-08",
+   "value": 1.0
+  },
+  {
+   "country": "Japan",
+   "indicator": "rate",
+   "date": "2026-09",
+   "value": 1.25
+  },
+  {
+   "country": "Japan",
+   "indicator": "rate",
+   "date": "2026-10",
+   "value": 1.25
+  },
+  {
+   "country": "Japan",
+   "indicator": "rate",
+   "date": "2026-11",
+   "value": 1.25
+  },
+  {
+   "country": "Japan",
+   "indicator": "rate",
+   "date": "2026-12",
+   "value": 1.25
+  },
+  {
+   "country": "Japan",
+   "indicator": "unemp",
+   "date": "2023-01",
+   "value": 2.5
+  },
+  {
+   "country": "Japan",
+   "indicator": "unemp",
+   "date": "2023-02",
+   "value": 2.6
+  },
+  {
+   "country": "Japan",
+   "indicator": "unemp",
+   "date": "2023-03",
+   "value": 2.7
+  },
+  {
+   "country": "Japan",
+   "indicator": "unemp",
+   "date": "2023-04",
+   "value": 2.6
+  },
+  {
+   "country": "Japan",
+   "indicator": "unemp",
+   "date": "2023-05",
+   "value": 2.5
+  },
+  {
+   "country": "Japan",
+   "indicator": "unemp",
+   "date": "2023-06",
+   "value": 2.5
+  },
+  {
+   "country": "Japan",
+   "indicator": "unemp",
+   "date": "2023-07",
+   "value": 2.6
+  },
+  {
+   "country": "Japan",
+   "indicator": "unemp",
+   "date": "2023-08",
+   "value": 2.6
+  },
+  {
+   "country": "Japan",
+   "indicator": "unemp",
+   "date": "2023-09",
+   "value": 2.6
+  },
+  {
+   "country": "Japan",
+   "indicator": "unemp",
+   "date": "2023-10",
+   "value": 2.5
+  },
+  {
+   "country": "Japan",
+   "indicator": "unemp",
+   "date": "2023-11",
+   "value": 2.6
+  },
+  {
+   "country": "Japan",
+   "indicator": "unemp",
+   "date": "2023-12",
+   "value": 2.5
+  },
+  {
+   "country": "Japan",
+   "indicator": "unemp",
+   "date": "2024-01",
+   "value": 2.5
+  },
+  {
+   "country": "Japan",
+   "indicator": "unemp",
+   "date": "2024-02",
+   "value": 2.6
+  },
+  {
+   "country": "Japan",
+   "indicator": "unemp",
+   "date": "2024-03",
+   "value": 2.6
+  },
+  {
+   "country": "Japan",
+   "indicator": "unemp",
+   "date": "2024-04",
+   "value": 2.6
+  },
+  {
+   "country": "Japan",
+   "indicator": "unemp",
+   "date": "2024-05",
+   "value": 2.6
+  },
+  {
+   "country": "Japan",
+   "indicator": "unemp",
+   "date": "2024-06",
+   "value": 2.5
+  },
+  {
+   "country": "Japan",
+   "indicator": "unemp",
+   "date": "2024-07",
+   "value": 2.7
+  },
+  {
+   "country": "Japan",
+   "indicator": "unemp",
+   "date": "2024-08",
+   "value": 2.5
+  },
+  {
+   "country": "Japan",
+   "indicator": "unemp",
+   "date": "2024-09",
+   "value": 2.4
+  },
+  {
+   "country": "Japan",
+   "indicator": "unemp",
+   "date": "2024-10",
+   "value": 2.5
+  },
+  {
+   "country": "Japan",
+   "indicator": "unemp",
+   "date": "2024-11",
+   "value": 2.5
+  },
+  {
+   "country": "Japan",
+   "indicator": "unemp",
+   "date": "2024-12",
+   "value": 2.5
+  },
+  {
+   "country": "Japan",
+   "indicator": "unemp",
+   "date": "2025-01",
+   "value": 2.5
+  },
+  {
+   "country": "Japan",
+   "indicator": "unemp",
+   "date": "2025-02",
+   "value": 2.4
+  },
+  {
+   "country": "Japan",
+   "indicator": "unemp",
+   "date": "2025-03",
+   "value": 2.5
+  },
+  {
+   "country": "Japan",
+   "indicator": "unemp",
+   "date": "2025-04",
+   "value": 2.5
+  },
+  {
+   "country": "Japan",
+   "indicator": "unemp",
+   "date": "2025-05",
+   "value": 2.5
+  },
+  {
+   "country": "Japan",
+   "indicator": "unemp",
+   "date": "2025-06",
+   "value": 2.5
+  },
+  {
+   "country": "Japan",
+   "indicator": "unemp",
+   "date": "2025-07",
+   "value": 2.4
+  },
+  {
+   "country": "Japan",
+   "indicator": "unemp",
+   "date": "2025-08",
+   "value": 2.6
+  },
+  {
+   "country": "Japan",
+   "indicator": "unemp",
+   "date": "2025-09",
+   "value": 2.6
+  },
+  {
+   "country": "Japan",
+   "indicator": "unemp",
+   "date": "2025-10",
+   "value": 2.6
+  },
+  {
+   "country": "Japan",
+   "indicator": "unemp",
+   "date": "2025-11",
+   "value": 2.6
+  },
+  {
+   "country": "Japan",
+   "indicator": "unemp",
+   "date": "2025-12",
+   "value": 2.6
+  },
+  {
+   "country": "Japan",
+   "indicator": "unemp",
+   "date": "2026-01",
+   "value": 2.7
+  },
+  {
+   "country": "Japan",
+   "indicator": "unemp",
+   "date": "2026-02",
+   "value": 2.6
+  },
+  {
+   "country": "Japan",
+   "indicator": "unemp",
+   "date": "2026-03",
+   "value": 2.7
+  },
+  {
+   "country": "Japan",
+   "indicator": "unemp",
+   "date": "2026-04",
+   "value": 2.5
+  },
+  {
+   "country": "Japan",
+   "indicator": "unemp",
+   "date": "2026-05",
+   "value": 2.5
+  },
+  {
+   "country": "Japan",
+   "indicator": "unemp",
+   "date": "2026-06",
+   "value": 2.5
+  },
+  {
+   "country": "Japan",
+   "indicator": "unemp",
+   "date": "2026-07",
+   "value": 2.4
+  },
+  {
+   "country": "Japan",
+   "indicator": "unemp",
+   "date": "2026-08",
+   "value": 2.5
+  },
+  {
+   "country": "Japan",
+   "indicator": "unemp",
+   "date": "2026-09",
+   "value": 2.4
+  },
+  {
+   "country": "Japan",
+   "indicator": "unemp",
+   "date": "2026-10",
+   "value": 2.4
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "cpi",
+   "date": "2023-01",
+   "value": 10.1
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "cpi",
+   "date": "2023-02",
+   "value": 10.4
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "cpi",
+   "date": "2023-03",
+   "value": 10.1
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "cpi",
+   "date": "2023-04",
+   "value": 8.7
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "cpi",
+   "date": "2023-05",
+   "value": 8.7
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "cpi",
+   "date": "2023-06",
+   "value": 7.9
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "cpi",
+   "date": "2023-07",
+   "value": 6.8
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "cpi",
+   "date": "2023-08",
+   "value": 6.7
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "cpi",
+   "date": "2023-09",
+   "value": 6.7
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "cpi",
+   "date": "2023-10",
+   "value": 4.6
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "cpi",
+   "date": "2023-11",
+   "value": 3.9
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "cpi",
+   "date": "2023-12",
+   "value": 4.0
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "cpi",
+   "date": "2024-01",
+   "value": 4.0
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "cpi",
+   "date": "2024-02",
+   "value": 3.4
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "cpi",
+   "date": "2024-03",
+   "value": 3.2
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "cpi",
+   "date": "2024-04",
+   "value": 2.3
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "cpi",
+   "date": "2024-05",
+   "value": 2.0
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "cpi",
+   "date": "2024-06",
+   "value": 2.0
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "cpi",
+   "date": "2024-07",
+   "value": 2.2
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "cpi",
+   "date": "2024-08",
+   "value": 2.2
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "cpi",
+   "date": "2024-09",
+   "value": 1.7
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "cpi",
+   "date": "2024-10",
+   "value": 2.3
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "cpi",
+   "date": "2024-11",
+   "value": 2.6
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "cpi",
+   "date": "2024-12",
+   "value": 2.5
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "cpi",
+   "date": "2025-01",
+   "value": 3.0
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "cpi",
+   "date": "2025-02",
+   "value": 2.8
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "cpi",
+   "date": "2025-03",
+   "value": 2.6
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "cpi",
+   "date": "2025-04",
+   "value": 3.5
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "cpi",
+   "date": "2025-05",
+   "value": 3.4
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "cpi",
+   "date": "2025-06",
+   "value": 3.6
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "cpi",
+   "date": "2025-07",
+   "value": 3.8
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "cpi",
+   "date": "2025-08",
+   "value": 3.8
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "cpi",
+   "date": "2025-09",
+   "value": 3.8
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "cpi",
+   "date": "2025-10",
+   "value": 3.6
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "cpi",
+   "date": "2025-11",
+   "value": 3.2
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "cpi",
+   "date": "2025-12",
+   "value": 3.4
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "cpi",
+   "date": "2026-01",
+   "value": 3.0
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "cpi",
+   "date": "2026-02",
+   "value": 3.0
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "cpi",
+   "date": "2026-03",
+   "value": 3.3
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "cpi",
+   "date": "2026-04",
+   "value": 2.8
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "cpi",
+   "date": "2026-05",
+   "value": 2.8
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "cpi",
+   "date": "2026-06",
+   "value": 2.6
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "cpi",
+   "date": "2026-07",
+   "value": 2.9
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "cpi",
+   "date": "2026-08",
+   "value": 3.1
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "cpi",
+   "date": "2026-09",
+   "value": 3.5
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "cpi",
+   "date": "2026-10",
+   "value": 3.6
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "cpi",
+   "date": "2026-11",
+   "value": 3.6
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "rate",
+   "date": "2023-01",
+   "value": 3.5
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "rate",
+   "date": "2023-02",
+   "value": 4.0
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "rate",
+   "date": "2023-03",
+   "value": 4.25
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "rate",
+   "date": "2023-04",
+   "value": 4.25
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "rate",
+   "date": "2023-05",
+   "value": 4.5
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "rate",
+   "date": "2023-06",
+   "value": 5.0
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "rate",
+   "date": "2023-07",
+   "value": 5.0
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "rate",
+   "date": "2023-08",
+   "value": 5.25
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "rate",
+   "date": "2023-09",
+   "value": 5.25
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "rate",
+   "date": "2023-10",
+   "value": 5.25
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "rate",
+   "date": "2023-11",
+   "value": 5.25
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "rate",
+   "date": "2023-12",
+   "value": 5.25
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "rate",
+   "date": "2024-01",
+   "value": 5.25
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "rate",
+   "date": "2024-02",
+   "value": 5.25
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "rate",
+   "date": "2024-03",
+   "value": 5.25
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "rate",
+   "date": "2024-04",
+   "value": 5.25
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "rate",
+   "date": "2024-05",
+   "value": 5.25
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "rate",
+   "date": "2024-06",
+   "value": 5.25
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "rate",
+   "date": "2024-07",
+   "value": 5.25
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "rate",
+   "date": "2024-08",
+   "value": 5.0
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "rate",
+   "date": "2024-09",
+   "value": 5.0
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "rate",
+   "date": "2024-10",
+   "value": 5.0
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "rate",
+   "date": "2024-11",
+   "value": 4.75
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "rate",
+   "date": "2024-12",
+   "value": 4.75
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "rate",
+   "date": "2025-01",
+   "value": 4.75
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "rate",
+   "date": "2025-02",
+   "value": 4.5
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "rate",
+   "date": "2025-03",
+   "value": 4.5
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "rate",
+   "date": "2025-04",
+   "value": 4.5
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "rate",
+   "date": "2025-05",
+   "value": 4.25
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "rate",
+   "date": "2025-06",
+   "value": 4.25
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "rate",
+   "date": "2025-07",
+   "value": 4.25
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "rate",
+   "date": "2025-08",
+   "value": 4.0
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "rate",
+   "date": "2025-09",
+   "value": 4.0
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "rate",
+   "date": "2025-10",
+   "value": 4.0
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "rate",
+   "date": "2025-11",
+   "value": 4.0
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "rate",
+   "date": "2025-12",
+   "value": 3.75
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "rate",
+   "date": "2026-01",
+   "value": 3.75
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "rate",
+   "date": "2026-02",
+   "value": 3.75
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "rate",
+   "date": "2026-03",
+   "value": 3.75
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "rate",
+   "date": "2026-04",
+   "value": 3.75
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "rate",
+   "date": "2026-05",
+   "value": 3.75
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "rate",
+   "date": "2026-06",
+   "value": 3.75
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "rate",
+   "date": "2026-07",
+   "value": 3.75
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "rate",
+   "date": "2026-08",
+   "value": 3.75
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "rate",
+   "date": "2026-09",
+   "value": 3.75
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "rate",
+   "date": "2026-10",
+   "value": 3.75
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "rate",
+   "date": "2026-11",
+   "value": 4.0
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "rate",
+   "date": "2026-12",
+   "value": 4.0
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "unemp",
+   "date": "2023-01",
+   "value": 4.0
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "unemp",
+   "date": "2023-02",
+   "value": 4.0
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "unemp",
+   "date": "2023-03",
+   "value": 3.9
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "unemp",
+   "date": "2023-04",
+   "value": 4.0
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "unemp",
+   "date": "2023-05",
+   "value": 4.2
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "unemp",
+   "date": "2023-06",
+   "value": 4.4
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "unemp",
+   "date": "2023-07",
+   "value": 4.3
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "unemp",
+   "date": "2023-08",
+   "value": 4.1
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "unemp",
+   "date": "2023-09",
+   "value": 4.0
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "unemp",
+   "date": "2023-10",
+   "value": 4.0
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "unemp",
+   "date": "2023-11",
+   "value": 3.9
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "unemp",
+   "date": "2023-12",
+   "value": 4.1
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "unemp",
+   "date": "2024-01",
+   "value": 4.2
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "unemp",
+   "date": "2024-02",
+   "value": 4.3
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "unemp",
+   "date": "2024-03",
+   "value": 4.4
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "unemp",
+   "date": "2024-04",
+   "value": 4.4
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "unemp",
+   "date": "2024-05",
+   "value": 4.2
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "unemp",
+   "date": "2024-06",
+   "value": 4.2
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "unemp",
+   "date": "2024-07",
+   "value": 4.1
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "unemp",
+   "date": "2024-08",
+   "value": 4.3
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "unemp",
+   "date": "2024-09",
+   "value": 4.2
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "unemp",
+   "date": "2024-10",
+   "value": 4.4
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "unemp",
+   "date": "2024-11",
+   "value": 4.4
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "unemp",
+   "date": "2024-12",
+   "value": 4.4
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "unemp",
+   "date": "2025-01",
+   "value": 4.5
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "unemp",
+   "date": "2025-02",
+   "value": 4.6
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "unemp",
+   "date": "2025-03",
+   "value": 4.6
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "unemp",
+   "date": "2025-04",
+   "value": 4.7
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "unemp",
+   "date": "2025-05",
+   "value": 4.7
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "unemp",
+   "date": "2025-06",
+   "value": 4.7
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "unemp",
+   "date": "2025-07",
+   "value": 4.8
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "unemp",
+   "date": "2025-08",
+   "value": 5.0
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "unemp",
+   "date": "2025-09",
+   "value": 5.1
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "unemp",
+   "date": "2025-10",
+   "value": 5.1
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "unemp",
+   "date": "2025-11",
+   "value": 5.2
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "unemp",
+   "date": "2025-12",
+   "value": 5.2
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "unemp",
+   "date": "2026-01",
+   "value": 4.9
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "unemp",
+   "date": "2026-02",
+   "value": 5.0
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "unemp",
+   "date": "2026-03",
+   "value": 4.9
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "unemp",
+   "date": "2026-04",
+   "value": 4.9
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "unemp",
+   "date": "2026-05",
+   "value": 4.9
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "unemp",
+   "date": "2026-06",
+   "value": 4.9
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "unemp",
+   "date": "2026-07",
+   "value": 4.7
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "unemp",
+   "date": "2026-08",
+   "value": 4.6
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "unemp",
+   "date": "2026-09",
+   "value": 4.7
+  },
+  {
+   "country": "United Kingdom",
+   "indicator": "unemp",
+   "date": "2026-10",
+   "value": 4.7
+  },
+  {
+   "country": "United States",
+   "indicator": "cpi",
+   "date": "2023-01",
+   "value": 6.3
+  },
+  {
+   "country": "United States",
+   "indicator": "cpi",
+   "date": "2023-02",
+   "value": 6.0
+  },
+  {
+   "country": "United States",
+   "indicator": "cpi",
+   "date": "2023-03",
+   "value": 4.9
+  },
+  {
+   "country": "United States",
+   "indicator": "cpi",
+   "date": "2023-04",
+   "value": 5.0
+  },
+  {
+   "country": "United States",
+   "indicator": "cpi",
+   "date": "2023-05",
+   "value": 4.1
+  },
+  {
+   "country": "United States",
+   "indicator": "cpi",
+   "date": "2023-06",
+   "value": 3.1
+  },
+  {
+   "country": "United States",
+   "indicator": "cpi",
+   "date": "2023-07",
+   "value": 3.3
+  },
+  {
+   "country": "United States",
+   "indicator": "cpi",
+   "date": "2023-08",
+   "value": 3.7
+  },
+  {
+   "country": "United States",
+   "indicator": "cpi",
+   "date": "2023-09",
+   "value": 3.7
+  },
+  {
+   "country": "United States",
+   "indicator": "cpi",
+   "date": "2023-10",
+   "value": 3.3
+  },
+  {
+   "country": "United States",
+   "indicator": "cpi",
+   "date": "2023-11",
+   "value": 3.1
+  },
+  {
+   "country": "United States",
+   "indicator": "cpi",
+   "date": "2023-12",
+   "value": 3.3
+  },
+  {
+   "country": "United States",
+   "indicator": "cpi",
+   "date": "2024-01",
+   "value": 3.1
+  },
+  {
+   "country": "United States",
+   "indicator": "cpi",
+   "date": "2024-02",
+   "value": 3.2
+  },
+  {
+   "country": "United States",
+   "indicator": "cpi",
+   "date": "2024-03",
+   "value": 3.5
+  },
+  {
+   "country": "United States",
+   "indicator": "cpi",
+   "date": "2024-04",
+   "value": 3.4
+  },
+  {
+   "country": "United States",
+   "indicator": "cpi",
+   "date": "2024-05",
+   "value": 3.2
+  },
+  {
+   "country": "United States",
+   "indicator": "cpi",
+   "date": "2024-06",
+   "value": 3.0
+  },
+  {
+   "country": "United States",
+   "indicator": "cpi",
+   "date": "2024-07",
+   "value": 2.9
+  },
+  {
+   "country": "United States",
+   "indicator": "cpi",
+   "date": "2024-08",
+   "value": 2.6
+  },
+  {
+   "country": "United States",
+   "indicator": "cpi",
+   "date": "2024-09",
+   "value": 2.4
+  },
+  {
+   "country": "United States",
+   "indicator": "cpi",
+   "date": "2024-10",
+   "value": 2.6
+  },
+  {
+   "country": "United States",
+   "indicator": "cpi",
+   "date": "2024-11",
+   "value": 2.7
+  },
+  {
+   "country": "United States",
+   "indicator": "cpi",
+   "date": "2024-12",
+   "value": 2.9
+  },
+  {
+   "country": "United States",
+   "indicator": "cpi",
+   "date": "2025-01",
+   "value": 3.0
+  },
+  {
+   "country": "United States",
+   "indicator": "cpi",
+   "date": "2025-02",
+   "value": 2.8
+  },
+  {
+   "country": "United States",
+   "indicator": "cpi",
+   "date": "2025-03",
+   "value": 2.4
+  },
+  {
+   "country": "United States",
+   "indicator": "cpi",
+   "date": "2025-04",
+   "value": 2.3
+  },
+  {
+   "country": "United States",
+   "indicator": "cpi",
+   "date": "2025-05",
+   "value": 2.4
+  },
+  {
+   "country": "United States",
+   "indicator": "cpi",
+   "date": "2025-06",
+   "value": 2.7
+  },
+  {
+   "country": "United States",
+   "indicator": "cpi",
+   "date": "2025-07",
+   "value": 2.7
+  },
+  {
+   "country": "United States",
+   "indicator": "cpi",
+   "date": "2025-08",
+   "value": 2.9
+  },
+  {
+   "country": "United States",
+   "indicator": "cpi",
+   "date": "2025-09",
+   "value": 3.0
+  },
+  {
+   "country": "United States",
+   "indicator": "cpi",
+   "date": "2025-11",
+   "value": 2.7
+  },
+  {
+   "country": "United States",
+   "indicator": "cpi",
+   "date": "2025-12",
+   "value": 2.7
+  },
+  {
+   "country": "United States",
+   "indicator": "cpi",
+   "date": "2026-01",
+   "value": 2.4
+  },
+  {
+   "country": "United States",
+   "indicator": "cpi",
+   "date": "2026-02",
+   "value": 2.4
+  },
+  {
+   "country": "United States",
+   "indicator": "cpi",
+   "date": "2026-03",
+   "value": 3.3
+  },
+  {
+   "country": "United States",
+   "indicator": "cpi",
+   "date": "2026-04",
+   "value": 3.8
+  },
+  {
+   "country": "United States",
+   "indicator": "cpi",
+   "date": "2026-05",
+   "value": 4.2
+  },
+  {
+   "country": "United States",
+   "indicator": "cpi",
+   "date": "2026-06",
+   "value": 3.5
+  },
+  {
+   "country": "United States",
+   "indicator": "cpi",
+   "date": "2026-07",
+   "value": 3.3
+  },
+  {
+   "country": "United States",
+   "indicator": "cpi",
+   "date": "2026-08",
+   "value": 3.4
+  },
+  {
+   "country": "United States",
+   "indicator": "cpi",
+   "date": "2026-09",
+   "value": 3.7
+  },
+  {
+   "country": "United States",
+   "indicator": "cpi",
+   "date": "2026-11",
+   "value": 3.7
+  },
+  {
+   "country": "United States",
+   "indicator": "rate",
+   "date": "2023-01",
+   "value": 4.33
+  },
+  {
+   "country": "United States",
+   "indicator": "rate",
+   "date": "2023-02",
+   "value": 4.57
+  },
+  {
+   "country": "United States",
+   "indicator": "rate",
+   "date": "2023-03",
+   "value": 4.65
+  },
+  {
+   "country": "United States",
+   "indicator": "rate",
+   "date": "2023-04",
+   "value": 4.83
+  },
+  {
+   "country": "United States",
+   "indicator": "rate",
+   "date": "2023-05",
+   "value": 5.06
+  },
+  {
+   "country": "United States",
+   "indicator": "rate",
+   "date": "2023-06",
+   "value": 5.08
+  },
+  {
+   "country": "United States",
+   "indicator": "rate",
+   "date": "2023-07",
+   "value": 5.12
+  },
+  {
+   "country": "United States",
+   "indicator": "rate",
+   "date": "2023-08",
+   "value": 5.33
+  },
+  {
+   "country": "United States",
+   "indicator": "rate",
+   "date": "2023-09",
+   "value": 5.33
+  },
+  {
+   "country": "United States",
+   "indicator": "rate",
+   "date": "2023-10",
+   "value": 5.33
+  },
+  {
+   "country": "United States",
+   "indicator": "rate",
+   "date": "2023-11",
+   "value": 5.33
+  },
+  {
+   "country": "United States",
+   "indicator": "rate",
+   "date": "2023-12",
+   "value": 5.33
+  },
+  {
+   "country": "United States",
+   "indicator": "rate",
+   "date": "2024-01",
+   "value": 5.33
+  },
+  {
+   "country": "United States",
+   "indicator": "rate",
+   "date": "2024-02",
+   "value": 5.33
+  },
+  {
+   "country": "United States",
+   "indicator": "rate",
+   "date": "2024-03",
+   "value": 5.33
+  },
+  {
+   "country": "United States",
+   "indicator": "rate",
+   "date": "2024-04",
+   "value": 5.33
+  },
+  {
+   "country": "United States",
+   "indicator": "rate",
+   "date": "2024-05",
+   "value": 5.33
+  },
+  {
+   "country": "United States",
+   "indicator": "rate",
+   "date": "2024-06",
+   "value": 5.33
+  },
+  {
+   "country": "United States",
+   "indicator": "rate",
+   "date": "2024-07",
+   "value": 5.33
+  },
+  {
+   "country": "United States",
+   "indicator": "rate",
+   "date": "2024-08",
+   "value": 5.33
+  },
+  {
+   "country": "United States",
+   "indicator": "rate",
+   "date": "2024-09",
+   "value": 5.13
+  },
+  {
+   "country": "United States",
+   "indicator": "rate",
+   "date": "2024-10",
+   "value": 4.83
+  },
+  {
+   "country": "United States",
+   "indicator": "rate",
+   "date": "2024-11",
+   "value": 4.64
+  },
+  {
+   "country": "United States",
+   "indicator": "rate",
+   "date": "2024-12",
+   "value": 4.48
+  },
+  {
+   "country": "United States",
+   "indicator": "rate",
+   "date": "2025-01",
+   "value": 4.33
+  },
+  {
+   "country": "United States",
+   "indicator": "rate",
+   "date": "2025-02",
+   "value": 4.33
+  },
+  {
+   "country": "United States",
+   "indicator": "rate",
+   "date": "2025-03",
+   "value": 4.33
+  },
+  {
+   "country": "United States",
+   "indicator": "rate",
+   "date": "2025-04",
+   "value": 4.33
+  },
+  {
+   "country": "United States",
+   "indicator": "rate",
+   "date": "2025-05",
+   "value": 4.33
+  },
+  {
+   "country": "United States",
+   "indicator": "rate",
+   "date": "2025-06",
+   "value": 4.33
+  },
+  {
+   "country": "United States",
+   "indicator": "rate",
+   "date": "2025-07",
+   "value": 4.33
+  },
+  {
+   "country": "United States",
+   "indicator": "rate",
+   "date": "2025-08",
+   "value": 4.33
+  },
+  {
+   "country": "United States",
+   "indicator": "rate",
+   "date": "2025-09",
+   "value": 4.22
+  },
+  {
+   "country": "United States",
+   "indicator": "rate",
+   "date": "2025-10",
+   "value": 4.09
+  },
+  {
+   "country": "United States",
+   "indicator": "rate",
+   "date": "2025-11",
+   "value": 3.88
+  },
+  {
+   "country": "United States",
+   "indicator": "rate",
+   "date": "2025-12",
+   "value": 3.72
+  },
+  {
+   "country": "United States",
+   "indicator": "rate",
+   "date": "2026-01",
+   "value": 3.64
+  },
+  {
+   "country": "United States",
+   "indicator": "rate",
+   "date": "2026-02",
+   "value": 3.64
+  },
+  {
+   "country": "United States",
+   "indicator": "rate",
+   "date": "2026-03",
+   "value": 3.64
+  },
+  {
+   "country": "United States",
+   "indicator": "rate",
+   "date": "2026-04",
+   "value": 3.64
+  },
+  {
+   "country": "United States",
+   "indicator": "rate",
+   "date": "2026-05",
+   "value": 3.63
+  },
+  {
+   "country": "United States",
+   "indicator": "rate",
+   "date": "2026-06",
+   "value": 3.63
+  },
+  {
+   "country": "United States",
+   "indicator": "rate",
+   "date": "2026-07",
+   "value": 3.63
+  },
+  {
+   "country": "United States",
+   "indicator": "rate",
+   "date": "2026-08",
+   "value": 3.63
+  },
+  {
+   "country": "United States",
+   "indicator": "rate",
+   "date": "2026-09",
+   "value": 3.75
+  },
+  {
+   "country": "United States",
+   "indicator": "rate",
+   "date": "2026-10",
+   "value": 3.88
+  },
+  {
+   "country": "United States",
+   "indicator": "rate",
+   "date": "2026-11",
+   "value": 3.88
+  },
+  {
+   "country": "United States",
+   "indicator": "rate",
+   "date": "2026-12",
+   "value": 4.125
+  },
+  {
+   "country": "United States",
+   "indicator": "unemp",
+   "date": "2023-01",
+   "value": 3.5
+  },
+  {
+   "country": "United States",
+   "indicator": "unemp",
+   "date": "2023-02",
+   "value": 3.6
+  },
+  {
+   "country": "United States",
+   "indicator": "unemp",
+   "date": "2023-03",
+   "value": 3.5
+  },
+  {
+   "country": "United States",
+   "indicator": "unemp",
+   "date": "2023-04",
+   "value": 3.4
+  },
+  {
+   "country": "United States",
+   "indicator": "unemp",
+   "date": "2023-05",
+   "value": 3.6
+  },
+  {
+   "country": "United States",
+   "indicator": "unemp",
+   "date": "2023-06",
+   "value": 3.6
+  },
+  {
+   "country": "United States",
+   "indicator": "unemp",
+   "date": "2023-07",
+   "value": 3.5
+  },
+  {
+   "country": "United States",
+   "indicator": "unemp",
+   "date": "2023-08",
+   "value": 3.7
+  },
+  {
+   "country": "United States",
+   "indicator": "unemp",
+   "date": "2023-09",
+   "value": 3.7
+  },
+  {
+   "country": "United States",
+   "indicator": "unemp",
+   "date": "2023-10",
+   "value": 3.9
+  },
+  {
+   "country": "United States",
+   "indicator": "unemp",
+   "date": "2023-11",
+   "value": 3.7
+  },
+  {
+   "country": "United States",
+   "indicator": "unemp",
+   "date": "2023-12",
+   "value": 3.8
+  },
+  {
+   "country": "United States",
+   "indicator": "unemp",
+   "date": "2024-01",
+   "value": 3.7
+  },
+  {
+   "country": "United States",
+   "indicator": "unemp",
+   "date": "2024-02",
+   "value": 3.9
+  },
+  {
+   "country": "United States",
+   "indicator": "unemp",
+   "date": "2024-03",
+   "value": 3.9
+  },
+  {
+   "country": "United States",
+   "indicator": "unemp",
+   "date": "2024-04",
+   "value": 3.9
+  },
+  {
+   "country": "United States",
+   "indicator": "unemp",
+   "date": "2024-05",
+   "value": 3.9
+  },
+  {
+   "country": "United States",
+   "indicator": "unemp",
+   "date": "2024-06",
+   "value": 4.1
+  },
+  {
+   "country": "United States",
+   "indicator": "unemp",
+   "date": "2024-07",
+   "value": 4.2
+  },
+  {
+   "country": "United States",
+   "indicator": "unemp",
+   "date": "2024-08",
+   "value": 4.2
+  },
+  {
+   "country": "United States",
+   "indicator": "unemp",
+   "date": "2024-09",
+   "value": 4.1
+  },
+  {
+   "country": "United States",
+   "indicator": "unemp",
+   "date": "2024-10",
+   "value": 4.1
+  },
+  {
+   "country": "United States",
+   "indicator": "unemp",
+   "date": "2024-11",
+   "value": 4.2
+  },
+  {
+   "country": "United States",
+   "indicator": "unemp",
+   "date": "2024-12",
+   "value": 4.1
+  },
+  {
+   "country": "United States",
+   "indicator": "unemp",
+   "date": "2025-01",
+   "value": 4.0
+  },
+  {
+   "country": "United States",
+   "indicator": "unemp",
+   "date": "2025-02",
+   "value": 4.2
+  },
+  {
+   "country": "United States",
+   "indicator": "unemp",
+   "date": "2025-03",
+   "value": 4.2
+  },
+  {
+   "country": "United States",
+   "indicator": "unemp",
+   "date": "2025-04",
+   "value": 4.2
+  },
+  {
+   "country": "United States",
+   "indicator": "unemp",
+   "date": "2025-05",
+   "value": 4.3
+  },
+  {
+   "country": "United States",
+   "indicator": "unemp",
+   "date": "2025-06",
+   "value": 4.1
+  },
+  {
+   "country": "United States",
+   "indicator": "unemp",
+   "date": "2025-07",
+   "value": 4.3
+  },
+  {
+   "country": "United States",
+   "indicator": "unemp",
+   "date": "2025-08",
+   "value": 4.3
+  },
+  {
+   "country": "United States",
+   "indicator": "unemp",
+   "date": "2025-09",
+   "value": 4.4
+  },
+  {
+   "country": "United States",
+   "indicator": "unemp",
+   "date": "2025-11",
+   "value": 4.5
+  },
+  {
+   "country": "United States",
+   "indicator": "unemp",
+   "date": "2025-12",
+   "value": 4.4
+  },
+  {
+   "country": "United States",
+   "indicator": "unemp",
+   "date": "2026-01",
+   "value": 4.3
+  },
+  {
+   "country": "United States",
+   "indicator": "unemp",
+   "date": "2026-02",
+   "value": 4.4
+  },
+  {
+   "country": "United States",
+   "indicator": "unemp",
+   "date": "2026-03",
+   "value": 4.3
+  },
+  {
+   "country": "United States",
+   "indicator": "unemp",
+   "date": "2026-04",
+   "value": 4.3
+  },
+  {
+   "country": "United States",
+   "indicator": "unemp",
+   "date": "2026-05",
+   "value": 4.3
+  },
+  {
+   "country": "United States",
+   "indicator": "unemp",
+   "date": "2026-06",
+   "value": 4.2
+  },
+  {
+   "country": "United States",
+   "indicator": "unemp",
+   "date": "2026-07",
+   "value": 4.1
+  },
+  {
+   "country": "United States",
+   "indicator": "unemp",
+   "date": "2026-08",
+   "value": 4.1
+  },
+  {
+   "country": "United States",
+   "indicator": "unemp",
+   "date": "2026-09",
+   "value": 4.2
+  },
+  {
+   "country": "United States",
+   "indicator": "unemp",
+   "date": "2026-10",
+   "value": 4.1
+  },
+  {
+   "country": "United States",
+   "indicator": "unemp",
+   "date": "2026-11",
+   "value": 4.0
+  }
+ ],
+ "estimates": [
+  {
+   "id": "US-nowcast-cpi",
+   "country": "United States",
+   "kind": "Nowcast",
+   "item": "Dec 2026 CPI, annual",
+   "value": 3.44,
+   "asof": "2026-12-17",
+   "source": "Cleveland Fed inflation nowcast",
+   "url": "https://www.clevelandfed.org/indicators-and-data/inflation-nowcasting",
+   "note": "Model estimate, updated daily. Official Dec figure due mid-Jan 2027."
+  },
+  {
+   "id": "US-nowcast-core",
+   "country": "United States",
+   "kind": "Nowcast",
+   "item": "Dec 2026 core CPI, annual",
+   "value": 2.93,
+   "asof": "2026-12-17",
+   "source": "Cleveland Fed inflation nowcast",
+   "url": "https://www.clevelandfed.org/indicators-and-data/inflation-nowcasting",
+   "note": "Model estimate, updated daily."
+  },
+  {
+   "id": "AU-rba-exp",
+   "country": "Australia",
+   "kind": "Economists' forecast",
+   "item": "RBA rate after first 2027 cut (Q3 2027)",
+   "value": 4.6,
+   "asof": "2026-12-06",
+   "source": "Poll of economists, via investingLive",
+   "url": "https://investinglive.com/central-banks/all-35-economists-see-the-rba-holding-at-4-85-this-week-with-two-cuts-expected-in-2027/",
+   "note": "18 of 30 see the first cut in Q3 2027; most see 4.35% by end-2027."
+  },
+  {
+   "id": "UK-boe-signal",
+   "country": "United Kingdom",
+   "kind": "Vote split",
+   "item": "MPC members voting to hike to 4.25%",
+   "value": 4,
+   "asof": "2026-12-17",
+   "source": "Bank of England minutes",
+   "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+   "note": "4 of 9 members. Signals a hike is close; next decision Feb 2027."
+  }
+ ],
+ "status": [
+  {
+   "key": "oecd_cpi",
+   "name": "OECD consumer prices",
+   "url": "https://data-explorer.oecd.org/",
+   "ok": null,
+   "checked": null,
+   "last_ok": null
+  },
+  {
+   "key": "oecd_unemp",
+   "name": "OECD monthly unemployment rates",
+   "url": "https://data-explorer.oecd.org/",
+   "ok": null,
+   "checked": null,
+   "last_ok": null
+  },
+  {
+   "key": "eurostat_hicp",
+   "name": "Eurostat HICP",
+   "url": "https://ec.europa.eu/eurostat/web/hicp",
+   "ok": null,
+   "checked": null,
+   "last_ok": null
+  },
+  {
+   "key": "bis_rates",
+   "name": "BIS central bank policy rates",
+   "url": "https://data.bis.org/topics/CBPOL",
+   "ok": null,
+   "checked": null,
+   "last_ok": null
+  }
+ ],
+ "seeded": true
+}
