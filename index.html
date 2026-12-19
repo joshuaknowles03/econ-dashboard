@@ -54,7 +54,10 @@ details { margin-top: 30px; font-size: 13px; color: var(--muted); }
 summary { cursor: pointer; color: var(--fg); }
 li { margin: 4px 0; }
 .err { color: var(--down); }
-@media (max-width: 420px) { .stats { grid-template-columns: 1fr; } }
+.now { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; margin-top: 10px; padding-top: 10px; border-top: 1px solid var(--line); }
+.now .nv { font-size: 15px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.now .lab, .now .meta { font-size: 11.5px; }
+@media (max-width: 420px) { .now { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 </style>
 </head>
 <body>
@@ -63,15 +66,8 @@ li { margin: 4px 0; }
   <p class="lede" id="lede">Loading the latest figures…</p>
   <p class="sub" id="asof"></p>
 
-  <h2>Market ETFs</h2>
-  <p class="sub">One broad-market fund per country, all listed in New York and priced in US dollars, so they also move with each currency. Refreshed about every 30 minutes while US markets are open.</p>
-  <div class="grid6" id="etfs"></div>
-
-  <h2>By country</h2>
-  <div class="grid" id="cards"></div>
-
   <h2>Each country over time</h2>
-  <p class="sub">Monthly since January 2023. The three indicators share one scale; the dashed ETF line uses its own scale on the right, so compare its direction, not its height. Hover or tap a chart to read a month.</p>
+  <p class="sub">Monthly since January 2023. The three indicators share one scale; the dashed ETF line uses its own scale on the right, so compare its direction, not its height. Hover or tap a chart to read a month. The latest figures sit under each chart.</p>
   <div class="legend"><span><span class="key" style="background:var(--c0)"></span>Inflation (annual)</span><span><span class="key" style="background:var(--c1)"></span>Policy rate</span><span><span class="key" style="background:var(--c2)"></span>Unemployment</span><span><span class="key" style="background:var(--c3)"></span>Market ETF price, dashed (right axis, US$)</span></div>
   <div class="grid" id="hist"></div>
 
@@ -100,6 +96,7 @@ li { margin: 4px 0; }
       <li>Unemployment: OECD monthly harmonised rates, seasonally adjusted. These can differ a little from national headline figures, for example France's quarterly INSEE figure. China's surveyed urban rate is kept by hand and has no chart.</li>
       <li>The indicator data refreshes once a day. A figure only changes when the source publishes a new month, which for most countries is a few weeks after the month ends.</li>
       <li>Bond yields and 3-month rates: OECD financial market data, monthly averages. A month appears a few weeks after it ends, and the latest month can be an estimate.</li>
+      <li>The ETFs are EWA, SPY, EWU, MCHI, EWQ and EWJ, all listed in New York and priced in US dollars, so they also move with each currency. Prices refresh about every 30 minutes while US markets are open.</li>
       <li>ETF prices come from Yahoo Finance's public feed, with Stooq as a backup. Neither is an official exchange feed, and either can change without notice.</li>
     </ul>
   </details>
@@ -135,7 +132,6 @@ li { margin: 4px 0; }
 
   // ---------- indicators ----------
   const pricesP = fetch('prices.json' + bust).then((r) => r.json()).catch((e) => { console.error(e); return null; });
-  pricesP.then((p) => { if (p) drawPrices(p); else document.getElementById('etfs').textContent = 'Could not load ETF prices.'; });
   Promise.all([fetch('data.json' + bust).then((r) => r.json()), pricesP]).then(([d, p]) => drawData(d, p)).catch((e) => {
     document.getElementById('lede').textContent = 'Could not load the indicator data.';
     console.error(e);
@@ -168,37 +164,6 @@ li { margin: 4px 0; }
         (bad.length ? `Couldn't refresh: ${bad.map((s) => s.name).join(', ')}, so their last good figures are shown.` : 'All automatic sources refreshed.');
     }
 
-    // cards
-    const RATE = { 'Australia': 'RBA cash rate', 'United States': 'Fed target range, midpoint', 'United Kingdom': 'Bank of England Bank Rate',
-      'China': '1-year Loan Prime Rate', 'France': 'ECB deposit rate (euro area)', 'Japan': 'Bank of Japan policy rate' };
-    const cards = document.getElementById('cards');
-    cards.replaceChildren();
-    COUNTRIES.forEach((c) => {
-      const card = el('section', 'card');
-      card.appendChild(el('h3', null, c));
-      card.appendChild(el('p', 'ratenote', 'Policy rate: ' + RATE[c]));
-      const stats = el('div', 'stats');
-      IND.forEach(([k, lab, dp]) => {
-        const r = latest[c + '|' + k];
-        const s = el('div');
-        s.appendChild(el('div', 'lab', k === 'unemp' ? 'Unemployment' : lab));
-        const n = el('div', 'num', r ? (+r.value).toFixed(dp === 2 ? 2 : 1) : '—');
-        if (r) n.appendChild(el('span', 'pct', '%'));
-        s.appendChild(n);
-        if (r) {
-          const m = el('div', 'meta', periodText(r.period));
-          if (!r.auto) m.appendChild(el('span', 'tag', 'by hand'));
-          if (r.stale) m.appendChild(el('span', 'tag warn', 'not refreshed'));
-          s.appendChild(m);
-          if (r.note) s.appendChild(el('div', 'note', r.note));
-          const src = el('div', 'meta'); src.appendChild(safeLink(r.url, r.source)); s.appendChild(src);
-        }
-        stats.appendChild(s);
-      });
-      card.appendChild(stats);
-      cards.appendChild(card);
-    });
-
     // history charts
     const all = (data.history || []).filter((r) => r.value != null && IND.some(([k]) => k === r.indicator));
     const host = document.getElementById('hist');
@@ -209,6 +174,7 @@ li { margin: 4px 0; }
       const card = el('section', 'card');
       card.appendChild(el('h3', null, c));
       const ch = el('div', 'chart'); card.appendChild(ch);
+      card.appendChild(nowStrip(c, latest, etfBy[c]));
       if (GAPS[c]) card.appendChild(el('p', 'small', GAPS[c]));
       host.appendChild(card);
       drawHist(ch, c, all.filter((r) => r.country === c), lo, hi, etfBy[c]);
@@ -217,6 +183,38 @@ li { margin: 4px 0; }
     drawYields(data, latest);
     drawGap(document.getElementById('gap'), rr);
     drawEstimates(data.estimates || []);
+  }
+
+  const RATE = { 'Australia': 'RBA cash rate', 'United States': 'Fed target range, midpoint', 'United Kingdom': 'Bank of England Bank Rate',
+    'China': '1-year Loan Prime Rate', 'France': 'ECB deposit rate (euro area)', 'Japan': 'Bank of Japan policy rate' };
+
+  // the latest figures, small, under each country's chart
+  function nowStrip(c, latest, etf) {
+    const box = el('div', 'now');
+    const cell = (lab, val, sub, tags) => {
+      const d = el('div');
+      d.appendChild(el('div', 'lab', lab));
+      d.appendChild(el('div', 'nv', val));
+      const m = el('div', 'meta', sub || '');
+      (tags || []).forEach((tg) => m.appendChild(tg));
+      d.appendChild(m);
+      box.appendChild(d);
+    };
+    IND.forEach(([k, lab, dp]) => {
+      const r = latest[c + '|' + k];
+      if (!r) { cell(lab, '—', k === 'unemp' && c === 'China' ? 'No figure' : ''); return; }
+      const tags = [];
+      if (!r.auto) tags.push(el('span', 'tag', 'by hand'));
+      if (r.stale) tags.push(el('span', 'tag warn', 'not refreshed'));
+      cell(lab, (+r.value).toFixed(dp) + '%', periodText(r.period), tags);
+      if (k === 'rate') box.lastChild.title = RATE[c];
+    });
+    if (etf && etf.price != null) {
+      let sub = etf.ticker;
+      if (etf.prev_close) { const pc = (etf.price - etf.prev_close) / etf.prev_close * 100; sub += ` ${pc >= 0 ? '+' : ''}${pc.toFixed(2)}% on the day`; }
+      cell('ETF', 'US$' + (+etf.price).toFixed(2), sub, etf.stale ? [el('span', 'tag warn', 'not refreshed')] : []);
+    }
+    return box;
   }
 
   function drawHist(node, country, rows, lo, hi, etf) {
@@ -374,39 +372,6 @@ li { margin: 4px 0; }
     });
   }
 
-  // ---------- ETF prices ----------
-  function drawPrices(p) {
-    const host = document.getElementById('etfs'); host.replaceChildren();
-    const quotes = p.quotes || [];
-    if (!quotes.length) { host.appendChild(el('p', 'small', 'Prices appear after the first automatic price update.')); return; }
-    const order = (q) => COUNTRIES.indexOf(q.country);
-    quotes.slice().sort((a, b) => order(a) - order(b)).forEach((q) => {
-      const card = el('section', 'card etf');
-      card.appendChild(el('div', 'lab', q.country));
-      const h = el('h3', null, q.ticker); card.appendChild(h);
-      card.appendChild(el('div', 'small', q.name));
-      if (q.price == null) { card.appendChild(el('div', 'small', 'No price yet.')); host.appendChild(card); return; }
-      card.appendChild(el('div', 'px', 'US$' + (+q.price).toFixed(2)));
-      if (q.prev_close) {
-        const ch = q.price - q.prev_close, pc = ch / q.prev_close * 100;
-        const c = el('div', 'chg ' + (ch >= 0 ? 'up' : 'down'), `${ch >= 0 ? '+' : ''}${ch.toFixed(2)} (${pc >= 0 ? '+' : ''}${pc.toFixed(2)}%) on the day`);
-        card.appendChild(c);
-      }
-      if (q.spark && q.spark.length > 1) {
-        const W = 150, H = 34, s = q.spark.map((d) => ({ t: new Date(d.t), c: d.c }));
-        const x = d3.scaleUtc().domain(d3.extent(s, (d) => d.t)).range([1, W - 1]);
-        const y = d3.scaleLinear().domain(d3.extent(s, (d) => d.c)).range([H - 2, 2]);
-        const svg = d3.select(card).append('div').attr('class', 'chart').append('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('height', H)
-          .attr('role', 'img').attr('aria-label', `${q.ticker} closing prices over the last month`);
-        svg.append('path').attr('d', d3.line().x((d) => x(d.t)).y((d) => y(d.c))(s)).style('fill', 'none').style('stroke', col(0)).style('stroke-width', 1.5);
-        card.appendChild(el('div', 'small', 'Last month'));
-      }
-      const m = el('div', 'small', `${q.source || ''}, ${local(q.as_of)}`);
-      if (q.stale) m.appendChild(el('span', 'tag warn', 'not refreshed'));
-      card.appendChild(m);
-      host.appendChild(card);
-    });
-  }
 })();
 </script>
 </body>
