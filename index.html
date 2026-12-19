@@ -76,7 +76,7 @@ li { margin: 4px 0; }
   <div class="grid" id="hist"></div>
 
   <h2>10-year bond yields and the yield curve</h2>
-  <p class="sub">The 10-year yield is the monthly average yield on each government's 10-year bonds. The curve is the 10-year yield minus the 3-month rate; below zero means the curve is inverted, which has often come before a recession. The UK has no 3-month series here, so its Bank Rate stands in.</p>
+  <p class="sub">The 10-year yield is the monthly average yield on each government's 10-year bonds. The curve is the 10-year yield minus the 3-month rate; below zero means the curve is inverted, which has often come before a recession. Where no 3-month rate is published for a month, as for the UK since February 2026, the policy rate stands in.</p>
   <div class="legend" id="ylegend"></div>
   <div class="grid">
     <section class="card"><h3>10-year yield</h3><div class="chart" id="y10"></div></section>
@@ -313,12 +313,14 @@ li { margin: 4px 0; }
     });
     const tb = document.getElementById('ytab'); tb.replaceChildren();
     COUNTRIES.forEach((c) => {
-      const a = latest[c + '|y10'], s = latest[c + '|y3m'] || latest[c + '|rate'], cv = latest[c + '|curve'];
+      const a = latest[c + '|y10'], cv = latest[c + '|curve'];
+      const s3 = latest[c + '|y3m'], use3 = s3 && a && s3.period.slice(0, 7) === a.period.slice(0, 7);
+      const s = use3 ? s3 : latest[c + '|rate'];
       if (!a) return;
       const tr = el('tr');
       tr.appendChild(el('td', null, c));
       tr.appendChild(el('td', 'v', (+a.value).toFixed(2) + '%'));
-      tr.appendChild(el('td', null, s ? (+s.value).toFixed(2) + '% ' + (latest[c + '|y3m'] ? '(3-month)' : '(policy rate)') : '—'));
+      tr.appendChild(el('td', null, s ? (+s.value).toFixed(2) + '% ' + (use3 ? '(3-month)' : '(policy rate)') : '—'));
       const td = el('td', 'v', cv ? ((cv.value > 0 ? '+' : '') + (+cv.value).toFixed(2) + ' pts') : '—');
       if (cv && cv.value < 0) td.style.color = 'var(--down)';
       tr.appendChild(td);
