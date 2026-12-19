@@ -8,11 +8,11 @@
 <style>
 :root {
   --bg: #fbfaf7; --panel: #ffffff; --fg: #1f1e1c; --muted: #6b6862; --line: #e4e1da; --grid: #eeebe5; --ref: #b9b4aa;
-  --c0: #2a6fdb; --c1: #d9731c; --c2: #1d9a84; --c3: #7a5bc7; --k0: #2a6fdb; --k1: #d9731c; --k2: #1d9a84; --k3: #c23b6e; --k4: #7a5bc7; --k5: #8a7a2a; --up: #1b8a4b; --down: #c23b30; --warn: #a86400;
+  --c0: #2a6fdb; --c1: #d9731c; --c2: #1d9a84; --c3: #c23b6e; --c4: #7a5bc7; --k0: #2a6fdb; --k1: #d9731c; --k2: #1d9a84; --k3: #c23b6e; --k4: #7a5bc7; --k5: #8a7a2a; --up: #1b8a4b; --down: #c23b30; --warn: #a86400;
 }
 @media (prefers-color-scheme: dark) {
   :root { --bg: #1a1918; --panel: #242321; --fg: #ecebe8; --muted: #a29f98; --line: #3a3835; --grid: #302e2b; --ref: #6c6862;
-    --c0: #6aa1ff; --c1: #f0954a; --c2: #3cc4a8; --c3: #b39bf0; --k0: #6aa1ff; --k1: #f0954a; --k2: #3cc4a8; --k3: #f07aa6; --k4: #b39bf0; --k5: #d6c46a; --up: #4cc57f; --down: #f07468; --warn: #e0a64a; }
+    --c0: #6aa1ff; --c1: #f0954a; --c2: #3cc4a8; --c3: #f07aa6; --c4: #b39bf0; --k0: #6aa1ff; --k1: #f0954a; --k2: #3cc4a8; --k3: #f07aa6; --k4: #b39bf0; --k5: #d6c46a; --up: #4cc57f; --down: #f07468; --warn: #e0a64a; }
 }
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--bg); color: var(--fg); font: 15px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; }
@@ -54,10 +54,10 @@ details { margin-top: 30px; font-size: 13px; color: var(--muted); }
 summary { cursor: pointer; color: var(--fg); }
 li { margin: 4px 0; }
 .err { color: var(--down); }
-.now { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; margin-top: 10px; padding-top: 10px; border-top: 1px solid var(--line); }
+.now { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 8px; margin-top: 10px; padding-top: 10px; border-top: 1px solid var(--line); }
 .now .nv { font-size: 15px; font-weight: 600; font-variant-numeric: tabular-nums; }
 .now .lab, .now .meta { font-size: 11.5px; }
-@media (max-width: 420px) { .now { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 480px) { .now { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 </style>
 </head>
 <body>
@@ -67,8 +67,8 @@ li { margin: 4px 0; }
   <p class="sub" id="asof"></p>
 
   <h2>Each country over time</h2>
-  <p class="sub">Monthly since January 2023. The three indicators share one scale; the dashed ETF line uses its own scale on the right, so compare its direction, not its height. Hover or tap a chart to read a month. The latest figures sit under each chart.</p>
-  <div class="legend"><span><span class="key" style="background:var(--c0)"></span>Inflation (annual)</span><span><span class="key" style="background:var(--c1)"></span>Policy rate</span><span><span class="key" style="background:var(--c2)"></span>Unemployment</span><span><span class="key" style="background:var(--c3)"></span>Market ETF price, dashed (right axis, US$)</span></div>
+  <p class="sub">Monthly since January 2023. The four rates share one scale; the dashed ETF line uses its own scale on the right, so compare its direction, not its height. Hover or tap a chart to read a month. The latest figures sit under each chart.</p>
+  <div class="legend"><span><span class="key" style="background:var(--c0)"></span>Inflation (annual)</span><span><span class="key" style="background:var(--c1)"></span>Policy rate</span><span><span class="key" style="background:var(--c2)"></span>Unemployment</span><span><span class="key" style="background:var(--c3)"></span>10-year bond yield</span><span><span class="key" style="background:var(--c4)"></span>Market ETF price, dashed (right axis, US$)</span></div>
   <div class="grid" id="hist"></div>
 
   <h2>10-year bond yields and the yield curve</h2>
@@ -105,7 +105,7 @@ li { margin: 4px 0; }
 <script>
 (function () {
   const COUNTRIES = ['Australia', 'United States', 'United Kingdom', 'China', 'France', 'Japan'];
-  const IND = [['cpi', 'Inflation', 1], ['rate', 'Policy rate', 2], ['unemp', 'Unemployment', 1]];
+  const IND = [['cpi', 'Inflation', 1], ['rate', 'Policy rate', 2], ['unemp', 'Unemployment', 1], ['y10', '10-year yield', 2]];
   const col = (i) => getComputedStyle(document.documentElement).getPropertyValue('--c' + i).trim();
   const fmtMonth = d3.utcFormat('%b %Y');
   const parseMonth = d3.utcParse('%Y-%m');
@@ -250,8 +250,8 @@ li { margin: 4px 0; }
       svg.append('g').selectAll('text').data(y2.ticks(4)).join('text').attr('x', W - m.r + 6).attr('y', (v) => y2(v)).attr('dy', '0.35em')
         .text((v) => '$' + v);
       svg.append('path').attr('d', d3.line().x((p) => x(p.t)).y((p) => y2(p.v))(etfPts))
-        .style('fill', 'none').style('stroke', 'var(--c3)').style('stroke-width', 1.75).style('stroke-dasharray', '4 3');
-      series.push({ label: etf.ticker + ' price', money: true, color: col(3), pts: etfPts, segs: [], y: y2 });
+        .style('fill', 'none').style('stroke', 'var(--c4)').style('stroke-width', 1.75).style('stroke-dasharray', '4 3');
+      series.push({ label: etf.ticker + ' price', money: true, color: col(4), pts: etfPts, segs: [], y: y2 });
     }
     const tip = el('div', 'tip'); tip.hidden = true; node.appendChild(tip);
     const rule = svg.append('line').attr('y1', m.t).attr('y2', H - m.b).style('stroke', 'var(--ref)').style('opacity', 0);
