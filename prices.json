@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-22T02:50:23Z",
+ "generated_at": "2026-12-22T19:49:23Z",
  "quotes": [
   {
    "country": "Australia",
    "ticker": "EWA",
    "name": "iShares MSCI Australia ETF",
-   "price": 26.48,
-   "prev_close": 26.17,
-   "as_of": "2026-12-21T21:00:00Z",
+   "price": 26.61,
+   "prev_close": 26.48,
+   "as_of": "2026-12-22T19:48:43Z",
    "currency": "USD",
    "spark": [
     {
@@ -89,6 +89,10 @@
     {
      "t": "2026-12-21T14:30:00Z",
      "c": 26.48
+    },
+    {
+     "t": "2026-12-22T14:30:00Z",
+     "c": 26.61
     }
    ],
    "source": "Yahoo Finance",
@@ -283,19 +287,19 @@
     },
     {
      "date": "2026-12",
-     "close": 26.48
+     "close": 26.61
     }
    ],
    "stale": false,
-   "checked": "2026-12-22T02:50:23Z"
+   "checked": "2026-12-22T19:49:23Z"
   },
   {
    "country": "United States",
    "ticker": "SPY",
    "name": "SPDR S&P 500 ETF Trust",
-   "price": 731.48,
-   "prev_close": 727.39,
-   "as_of": "2026-12-21T21:00:00Z",
+   "price": 727.54,
+   "prev_close": 731.48,
+   "as_of": "2026-12-22T19:49:21Z",
    "currency": "USD",
    "spark": [
     {
@@ -377,6 +381,10 @@
     {
      "t": "2026-12-21T14:30:00Z",
      "c": 731.48
+    },
+    {
+     "t": "2026-12-22T14:30:00Z",
+     "c": 727.54
     }
    ],
    "source": "Yahoo Finance",
@@ -571,19 +579,19 @@
     },
     {
      "date": "2026-12",
-     "close": 731.48
+     "close": 727.54
     }
    ],
    "stale": false,
-   "checked": "2026-12-22T02:50:23Z"
+   "checked": "2026-12-22T19:49:23Z"
   },
   {
    "country": "United Kingdom",
    "ticker": "EWU",
    "name": "iShares MSCI United Kingdom ETF",
-   "price": 45.32,
-   "prev_close": 44.9,
-   "as_of": "2026-12-21T21:00:00Z",
+   "price": 45.62,
+   "prev_close": 45.32,
+   "as_of": "2026-12-22T19:48:35Z",
    "currency": "USD",
    "spark": [
     {
@@ -665,6 +673,10 @@
     {
      "t": "2026-12-21T14:30:00Z",
      "c": 45.32
+    },
+    {
+     "t": "2026-12-22T14:30:00Z",
+     "c": 45.62
     }
    ],
    "source": "Yahoo Finance",
@@ -859,19 +871,19 @@
     },
     {
      "date": "2026-12",
-     "close": 45.32
+     "close": 45.62
     }
    ],
    "stale": false,
-   "checked": "2026-12-22T02:50:23Z"
+   "checked": "2026-12-22T19:49:23Z"
   },
   {
    "country": "China",
    "ticker": "MCHI",
    "name": "iShares MSCI China ETF",
-   "price": 46.76,
-   "prev_close": 46.41,
-   "as_of": "2026-12-21T21:00:01Z",
+   "price": 46.9,
+   "prev_close": 46.76,
+   "as_of": "2026-12-22T19:48:43Z",
    "currency": "USD",
    "spark": [
     {
@@ -953,6 +965,10 @@
     {
      "t": "2026-12-21T14:30:00Z",
      "c": 46.76
+    },
+    {
+     "t": "2026-12-22T14:30:00Z",
+     "c": 46.9
     }
    ],
    "source": "Yahoo Finance",
@@ -1147,19 +1163,19 @@
     },
     {
      "date": "2026-12",
-     "close": 46.76
+     "close": 46.9
     }
    ],
    "stale": false,
-   "checked": "2026-12-22T02:50:23Z"
+   "checked": "2026-12-22T19:49:23Z"
   },
   {
    "country": "France",
    "ticker": "EWQ",
    "name": "iShares MSCI France ETF",
-   "price": 41.69,
-   "prev_close": 41.04,
-   "as_of": "2026-12-21T21:00:00Z",
+   "price": 41.94,
+   "prev_close": 41.69,
+   "as_of": "2026-12-22T19:49:01Z",
    "currency": "USD",
    "spark": [
     {
@@ -1241,6 +1257,10 @@
     {
      "t": "2026-12-21T14:30:00Z",
      "c": 41.69
+    },
+    {
+     "t": "2026-12-22T14:30:00Z",
+     "c": 41.94
     }
    ],
    "source": "Yahoo Finance",
@@ -1435,19 +1455,19 @@
     },
     {
      "date": "2026-12",
-     "close": 41.69
+     "close": 41.94
     }
    ],
    "stale": false,
-   "checked": "2026-12-22T02:50:23Z"
+   "checked": "2026-12-22T19:49:23Z"
   },
   {
    "country": "Japan",
    "ticker": "EWJ",
    "name": "iShares MSCI Japan ETF",
-   "price": 89.44,
-   "prev_close": 88.63,
-   "as_of": "2026-12-21T21:00:00Z",
+   "price": 89.27,
+   "prev_close": 89.44,
+   "as_of": "2026-12-22T19:49:21Z",
    "currency": "USD",
    "spark": [
     {
@@ -1529,6 +1549,10 @@
     {
      "t": "2026-12-21T14:30:00Z",
      "c": 89.44
+    },
+    {
+     "t": "2026-12-22T14:30:00Z",
+     "c": 89.26
     }
    ],
    "source": "Yahoo Finance",
@@ -1723,11 +1747,11 @@
     },
     {
      "date": "2026-12",
-     "close": 89.44
+     "close": 89.26
     }
    ],
    "stale": false,
-   "checked": "2026-12-22T02:50:23Z"
+   "checked": "2026-12-22T19:49:23Z"
   }
  ]
 }
