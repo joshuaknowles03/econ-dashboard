@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-23T00:11:44Z",
+ "generated_at": "2026-12-23T19:28:32Z",
  "quotes": [
   {
    "country": "Australia",
    "ticker": "EWA",
    "name": "iShares MSCI Australia ETF",
-   "price": 26.66,
+   "price": 26.93,
    "prev_close": 26.48,
-   "as_of": "2026-12-22T21:00:00Z",
+   "as_of": "2026-12-23T19:28:11Z",
    "currency": "USD",
    "spark": [
     {
@@ -91,8 +91,8 @@
      "c": 26.48
     },
     {
-     "t": "2026-12-22T14:30:00Z",
-     "c": 26.66
+     "t": "2026-12-23T14:30:00Z",
+     "c": 26.93
     }
    ],
    "source": "Yahoo Finance",
@@ -287,19 +287,19 @@
     },
     {
      "date": "2026-12",
-     "close": 26.66
+     "close": 26.93
     }
    ],
    "stale": false,
-   "checked": "2026-12-23T00:11:44Z"
+   "checked": "2026-12-23T19:28:32Z"
   },
   {
    "country": "United States",
    "ticker": "SPY",
    "name": "SPDR S&P 500 ETF Trust",
-   "price": 728.7,
+   "price": 732.47,
    "prev_close": 731.48,
-   "as_of": "2026-12-22T21:00:00Z",
+   "as_of": "2026-12-23T19:28:29Z",
    "currency": "USD",
    "spark": [
     {
@@ -383,8 +383,8 @@
      "c": 731.48
     },
     {
-     "t": "2026-12-22T14:30:00Z",
-     "c": 728.7
+     "t": "2026-12-23T14:30:00Z",
+     "c": 732.47
     }
    ],
    "source": "Yahoo Finance",
@@ -579,19 +579,19 @@
     },
     {
      "date": "2026-12",
-     "close": 728.7
+     "close": 732.47
     }
    ],
    "stale": false,
-   "checked": "2026-12-23T00:11:44Z"
+   "checked": "2026-12-23T19:28:32Z"
   },
   {
    "country": "United Kingdom",
    "ticker": "EWU",
    "name": "iShares MSCI United Kingdom ETF",
-   "price": 45.67,
+   "price": 46.07,
    "prev_close": 45.32,
-   "as_of": "2026-12-22T21:00:00Z",
+   "as_of": "2026-12-23T19:28:04Z",
    "currency": "USD",
    "spark": [
     {
@@ -675,8 +675,8 @@
      "c": 45.32
     },
     {
-     "t": "2026-12-22T14:30:00Z",
-     "c": 45.67
+     "t": "2026-12-23T14:30:00Z",
+     "c": 46.07
     }
    ],
    "source": "Yahoo Finance",
@@ -871,19 +871,19 @@
     },
     {
      "date": "2026-12",
-     "close": 45.67
+     "close": 46.07
     }
    ],
    "stale": false,
-   "checked": "2026-12-23T00:11:44Z"
+   "checked": "2026-12-23T19:28:32Z"
   },
   {
    "country": "China",
    "ticker": "MCHI",
    "name": "iShares MSCI China ETF",
-   "price": 46.9,
+   "price": 47.03,
    "prev_close": 46.76,
-   "as_of": "2026-12-22T21:00:01Z",
+   "as_of": "2026-12-23T19:28:08Z",
    "currency": "USD",
    "spark": [
     {
@@ -967,8 +967,8 @@
      "c": 46.76
     },
     {
-     "t": "2026-12-22T14:30:00Z",
-     "c": 46.9
+     "t": "2026-12-23T14:30:00Z",
+     "c": 47.03
     }
    ],
    "source": "Yahoo Finance",
@@ -1163,19 +1163,19 @@
     },
     {
      "date": "2026-12",
-     "close": 46.9
+     "close": 47.03
     }
    ],
    "stale": false,
-   "checked": "2026-12-23T00:11:44Z"
+   "checked": "2026-12-23T19:28:32Z"
   },
   {
    "country": "France",
    "ticker": "EWQ",
    "name": "iShares MSCI France ETF",
-   "price": 41.98,
+   "price": 42.23,
    "prev_close": 41.69,
-   "as_of": "2026-12-22T21:00:00Z",
+   "as_of": "2026-12-23T19:26:46Z",
    "currency": "USD",
    "spark": [
     {
@@ -1259,8 +1259,8 @@
      "c": 41.69
     },
     {
-     "t": "2026-12-22T14:30:00Z",
-     "c": 41.98
+     "t": "2026-12-23T14:30:00Z",
+     "c": 42.24
     }
    ],
    "source": "Yahoo Finance",
@@ -1455,19 +1455,19 @@
     },
     {
      "date": "2026-12",
-     "close": 41.98
+     "close": 42.24
     }
    ],
    "stale": false,
-   "checked": "2026-12-23T00:11:44Z"
+   "checked": "2026-12-23T19:28:32Z"
   },
   {
    "country": "Japan",
    "ticker": "EWJ",
    "name": "iShares MSCI Japan ETF",
-   "price": 89.46,
+   "price": 89.47,
    "prev_close": 89.44,
-   "as_of": "2026-12-22T21:00:00Z",
+   "as_of": "2026-12-23T19:28:32Z",
    "currency": "USD",
    "spark": [
     {
@@ -1551,8 +1551,8 @@
      "c": 89.44
     },
     {
-     "t": "2026-12-22T14:30:00Z",
-     "c": 89.46
+     "t": "2026-12-23T14:30:00Z",
+     "c": 89.47
     }
    ],
    "source": "Yahoo Finance",
@@ -1747,11 +1747,11 @@
     },
     {
      "date": "2026-12",
-     "close": 89.46
+     "close": 89.47
     }
    ],
    "stale": false,
-   "checked": "2026-12-23T00:11:44Z"
+   "checked": "2026-12-23T19:28:32Z"
   }
  ]
 }
