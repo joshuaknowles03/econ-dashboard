@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T01:26:12Z",
+ "generated_at": "2026-12-24T01:30:40Z",
  "latest": [
   {
    "country": "Australia",
@@ -37,15 +37,15 @@
    "url": "https://data.bis.org/topics/CBPOL",
    "source_key": "bis_rates",
    "auto": true,
-   "stale": false,
+   "stale": true,
    "note": ""
   },
   {
    "country": "Australia",
    "indicator": "unemp",
    "measure": "Unemployment rate, seasonally adjusted",
-   "value": 4.9,
-   "period": "2026-10",
+   "value": 4.8,
+   "period": "2026-11",
    "source": "OECD monthly unemployment rates",
    "url": "https://data-explorer.oecd.org/",
    "source_key": "oecd_unemp",
@@ -115,7 +115,7 @@
    "url": "https://data.bis.org/topics/CBPOL",
    "source_key": "bis_rates",
    "auto": true,
-   "stale": false,
+   "stale": true,
    "note": ""
   },
   {
@@ -180,7 +180,7 @@
    "url": "https://data.bis.org/topics/CBPOL",
    "source_key": "bis_rates",
    "auto": true,
-   "stale": false,
+   "stale": true,
    "note": ""
   },
   {
@@ -258,7 +258,7 @@
    "url": "https://data.bis.org/topics/CBPOL",
    "source_key": "bis_rates",
    "auto": true,
-   "stale": false,
+   "stale": true,
    "note": ""
   },
   {
@@ -336,7 +336,7 @@
    "url": "https://data.bis.org/topics/CBPOL",
    "source_key": "bis_rates",
    "auto": true,
-   "stale": false,
+   "stale": true,
    "note": ""
   },
   {
@@ -414,7 +414,7 @@
    "url": "https://data.bis.org/topics/CBPOL",
    "source_key": "bis_rates",
    "auto": true,
-   "stale": false,
+   "stale": true,
    "note": ""
   },
   {
@@ -1483,6 +1483,12 @@
    "indicator": "unemp",
    "date": "2026-10",
    "value": 4.9
+  },
+  {
+   "country": "Australia",
+   "indicator": "unemp",
+   "date": "2026-11",
+   "value": 4.8
   },
   {
    "country": "Australia",
@@ -9985,40 +9991,41 @@
    "name": "OECD consumer prices",
    "url": "https://data-explorer.oecd.org/",
    "ok": true,
-   "checked": "2026-12-23T01:26:12Z",
-   "last_ok": "2026-12-23T01:26:12Z"
+   "checked": "2026-12-24T01:30:40Z",
+   "last_ok": "2026-12-24T01:30:40Z"
   },
   {
    "key": "oecd_unemp",
    "name": "OECD monthly unemployment rates",
    "url": "https://data-explorer.oecd.org/",
    "ok": true,
-   "checked": "2026-12-23T01:26:12Z",
-   "last_ok": "2026-12-23T01:26:12Z"
+   "checked": "2026-12-24T01:30:40Z",
+   "last_ok": "2026-12-24T01:30:40Z"
   },
   {
    "key": "eurostat_hicp",
    "name": "Eurostat HICP",
    "url": "https://ec.europa.eu/eurostat/web/hicp",
    "ok": true,
-   "checked": "2026-12-23T01:26:12Z",
-   "last_ok": "2026-12-23T01:26:12Z"
+   "checked": "2026-12-24T01:30:40Z",
+   "last_ok": "2026-12-24T01:30:40Z"
   },
   {
    "key": "bis_rates",
    "name": "BIS central bank policy rates",
    "url": "https://data.bis.org/topics/CBPOL",
-   "ok": true,
-   "checked": "2026-12-23T01:26:12Z",
-   "last_ok": "2026-12-23T01:26:12Z"
+   "ok": false,
+   "checked": "2026-12-24T01:30:40Z",
+   "last_ok": "2026-12-23T01:26:12Z",
+   "error": "HTTPError: HTTP Error 503: Service Unavailable"
   },
   {
    "key": "oecd_yields",
    "name": "OECD financial market rates",
    "url": "https://data-explorer.oecd.org/",
    "ok": true,
-   "checked": "2026-12-23T01:26:12Z",
-   "last_ok": "2026-12-23T01:26:12Z"
+   "checked": "2026-12-24T01:30:40Z",
+   "last_ok": "2026-12-24T01:30:40Z"
   }
  ]
 }
