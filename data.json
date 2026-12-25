@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T01:30:40Z",
+ "generated_at": "2026-12-25T01:23:05Z",
  "latest": [
   {
    "country": "Australia",
@@ -9991,31 +9991,31 @@
    "name": "OECD consumer prices",
    "url": "https://data-explorer.oecd.org/",
    "ok": true,
-   "checked": "2026-12-24T01:30:40Z",
-   "last_ok": "2026-12-24T01:30:40Z"
+   "checked": "2026-12-25T01:23:05Z",
+   "last_ok": "2026-12-25T01:23:05Z"
   },
   {
    "key": "oecd_unemp",
    "name": "OECD monthly unemployment rates",
    "url": "https://data-explorer.oecd.org/",
    "ok": true,
-   "checked": "2026-12-24T01:30:40Z",
-   "last_ok": "2026-12-24T01:30:40Z"
+   "checked": "2026-12-25T01:23:05Z",
+   "last_ok": "2026-12-25T01:23:05Z"
   },
   {
    "key": "eurostat_hicp",
    "name": "Eurostat HICP",
    "url": "https://ec.europa.eu/eurostat/web/hicp",
    "ok": true,
-   "checked": "2026-12-24T01:30:40Z",
-   "last_ok": "2026-12-24T01:30:40Z"
+   "checked": "2026-12-25T01:23:05Z",
+   "last_ok": "2026-12-25T01:23:05Z"
   },
   {
    "key": "bis_rates",
    "name": "BIS central bank policy rates",
    "url": "https://data.bis.org/topics/CBPOL",
    "ok": false,
-   "checked": "2026-12-24T01:30:40Z",
+   "checked": "2026-12-25T01:23:05Z",
    "last_ok": "2026-12-23T01:26:12Z",
    "error": "HTTPError: HTTP Error 503: Service Unavailable"
   },
@@ -10024,8 +10024,8 @@
    "name": "OECD financial market rates",
    "url": "https://data-explorer.oecd.org/",
    "ok": true,
-   "checked": "2026-12-24T01:30:40Z",
-   "last_ok": "2026-12-24T01:30:40Z"
+   "checked": "2026-12-25T01:23:05Z",
+   "last_ok": "2026-12-25T01:23:05Z"
   }
  ]
 }
