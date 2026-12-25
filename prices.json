@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T23:41:24Z",
+ "generated_at": "2026-12-25T19:13:37Z",
  "quotes": [
   {
    "country": "Australia",
@@ -291,7 +291,7 @@
     }
    ],
    "stale": false,
-   "checked": "2026-12-24T23:41:24Z"
+   "checked": "2026-12-25T19:13:37Z"
   },
   {
    "country": "United States",
@@ -583,7 +583,7 @@
     }
    ],
    "stale": false,
-   "checked": "2026-12-24T23:41:24Z"
+   "checked": "2026-12-25T19:13:37Z"
   },
   {
    "country": "United Kingdom",
@@ -875,7 +875,7 @@
     }
    ],
    "stale": false,
-   "checked": "2026-12-24T23:41:24Z"
+   "checked": "2026-12-25T19:13:37Z"
   },
   {
    "country": "China",
@@ -1167,7 +1167,7 @@
     }
    ],
    "stale": false,
-   "checked": "2026-12-24T23:41:24Z"
+   "checked": "2026-12-25T19:13:37Z"
   },
   {
    "country": "France",
@@ -1459,7 +1459,7 @@
     }
    ],
    "stale": false,
-   "checked": "2026-12-24T23:41:24Z"
+   "checked": "2026-12-25T19:13:37Z"
   },
   {
    "country": "Japan",
@@ -1751,7 +1751,7 @@
     }
    ],
    "stale": false,
-   "checked": "2026-12-24T23:41:24Z"
+   "checked": "2026-12-25T19:13:37Z"
   }
  ]
 }
