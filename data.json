@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T01:23:05Z",
+ "generated_at": "2026-12-26T01:14:51Z",
  "latest": [
   {
    "country": "Australia",
@@ -343,8 +343,8 @@
    "country": "United Kingdom",
    "indicator": "unemp",
    "measure": "Unemployment rate, seasonally adjusted",
-   "value": 4.6,
-   "period": "2026-08",
+   "value": 4.7,
+   "period": "2026-09",
    "source": "OECD monthly unemployment rates",
    "url": "https://data-explorer.oecd.org/",
    "source_key": "oecd_unemp",
@@ -7750,6 +7750,12 @@
   },
   {
    "country": "United Kingdom",
+   "indicator": "unemp",
+   "date": "2026-09",
+   "value": 4.7
+  },
+  {
+   "country": "United Kingdom",
    "indicator": "y10",
    "date": "2023-01",
    "value": 3.51
@@ -9991,31 +9997,31 @@
    "name": "OECD consumer prices",
    "url": "https://data-explorer.oecd.org/",
    "ok": true,
-   "checked": "2026-12-25T01:23:05Z",
-   "last_ok": "2026-12-25T01:23:05Z"
+   "checked": "2026-12-26T01:14:51Z",
+   "last_ok": "2026-12-26T01:14:51Z"
   },
   {
    "key": "oecd_unemp",
    "name": "OECD monthly unemployment rates",
    "url": "https://data-explorer.oecd.org/",
    "ok": true,
-   "checked": "2026-12-25T01:23:05Z",
-   "last_ok": "2026-12-25T01:23:05Z"
+   "checked": "2026-12-26T01:14:51Z",
+   "last_ok": "2026-12-26T01:14:51Z"
   },
   {
    "key": "eurostat_hicp",
    "name": "Eurostat HICP",
    "url": "https://ec.europa.eu/eurostat/web/hicp",
    "ok": true,
-   "checked": "2026-12-25T01:23:05Z",
-   "last_ok": "2026-12-25T01:23:05Z"
+   "checked": "2026-12-26T01:14:51Z",
+   "last_ok": "2026-12-26T01:14:51Z"
   },
   {
    "key": "bis_rates",
    "name": "BIS central bank policy rates",
    "url": "https://data.bis.org/topics/CBPOL",
    "ok": false,
-   "checked": "2026-12-25T01:23:05Z",
+   "checked": "2026-12-26T01:14:51Z",
    "last_ok": "2026-12-23T01:26:12Z",
    "error": "HTTPError: HTTP Error 503: Service Unavailable"
   },
@@ -10024,8 +10030,8 @@
    "name": "OECD financial market rates",
    "url": "https://data-explorer.oecd.org/",
    "ok": true,
-   "checked": "2026-12-25T01:23:05Z",
-   "last_ok": "2026-12-25T01:23:05Z"
+   "checked": "2026-12-26T01:14:51Z",
+   "last_ok": "2026-12-26T01:14:51Z"
   }
  ]
 }
