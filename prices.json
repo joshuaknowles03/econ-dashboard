@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-30T01:47:07Z",
+ "generated_at": "2026-12-30T23:39:21Z",
  "quotes": [
   {
    "country": "Australia",
    "ticker": "EWA",
    "name": "iShares MSCI Australia ETF",
-   "price": 27.14,
-   "prev_close": 27.88,
-   "as_of": "2026-12-29T21:00:00Z",
+   "price": 26.88,
+   "prev_close": 27.14,
+   "as_of": "2026-12-30T21:00:00Z",
    "currency": "USD",
    "spark": [
     {
@@ -89,6 +89,14 @@
     {
      "t": "2026-12-28T14:30:00Z",
      "c": 27.17
+    },
+    {
+     "t": "2026-12-29T14:30:00Z",
+     "c": 27.14
+    },
+    {
+     "t": "2026-12-30T14:30:00Z",
+     "c": 26.88
     }
    ],
    "source": "Yahoo Finance",
@@ -283,19 +291,19 @@
     },
     {
      "date": "2026-12",
-     "close": 27.14
+     "close": 26.88
     }
    ],
    "stale": false,
-   "checked": "2026-12-30T01:47:07Z"
+   "checked": "2026-12-30T23:39:21Z"
   },
   {
    "country": "United States",
    "ticker": "SPY",
    "name": "SPDR S&P 500 ETF Trust",
-   "price": 736.27,
-   "prev_close": 728.32,
-   "as_of": "2026-12-29T21:00:00Z",
+   "price": 729.61,
+   "prev_close": 736.27,
+   "as_of": "2026-12-30T21:00:00Z",
    "currency": "USD",
    "spark": [
     {
@@ -377,6 +385,14 @@
     {
      "t": "2026-12-28T14:30:00Z",
      "c": 738.58
+    },
+    {
+     "t": "2026-12-29T14:30:00Z",
+     "c": 736.27
+    },
+    {
+     "t": "2026-12-30T14:30:00Z",
+     "c": 729.61
     }
    ],
    "source": "Yahoo Finance",
@@ -571,19 +587,19 @@
     },
     {
      "date": "2026-12",
-     "close": 736.27
+     "close": 729.61
     }
    ],
    "stale": false,
-   "checked": "2026-12-30T01:47:07Z"
+   "checked": "2026-12-30T23:39:21Z"
   },
   {
    "country": "United Kingdom",
    "ticker": "EWU",
    "name": "iShares MSCI United Kingdom ETF",
-   "price": 46.14,
-   "prev_close": 46.84,
-   "as_of": "2026-12-29T21:00:00Z",
+   "price": 45.82,
+   "prev_close": 46.14,
+   "as_of": "2026-12-30T21:00:00Z",
    "currency": "USD",
    "spark": [
     {
@@ -665,6 +681,14 @@
     {
      "t": "2026-12-28T14:30:00Z",
      "c": 46.49
+    },
+    {
+     "t": "2026-12-29T14:30:00Z",
+     "c": 46.14
+    },
+    {
+     "t": "2026-12-30T14:30:00Z",
+     "c": 45.82
     }
    ],
    "source": "Yahoo Finance",
@@ -859,19 +883,19 @@
     },
     {
      "date": "2026-12",
-     "close": 46.14
+     "close": 45.82
     }
    ],
    "stale": false,
-   "checked": "2026-12-30T01:47:07Z"
+   "checked": "2026-12-30T23:39:21Z"
   },
   {
    "country": "China",
    "ticker": "MCHI",
    "name": "iShares MSCI China ETF",
-   "price": 46.63,
-   "prev_close": 47.99,
-   "as_of": "2026-12-29T21:00:01Z",
+   "price": 46.88,
+   "prev_close": 46.63,
+   "as_of": "2026-12-30T21:00:00Z",
    "currency": "USD",
    "spark": [
     {
@@ -953,6 +977,14 @@
     {
      "t": "2026-12-28T14:30:00Z",
      "c": 46.89
+    },
+    {
+     "t": "2026-12-29T14:30:00Z",
+     "c": 46.63
+    },
+    {
+     "t": "2026-12-30T14:30:00Z",
+     "c": 46.88
     }
    ],
    "source": "Yahoo Finance",
@@ -1147,19 +1179,19 @@
     },
     {
      "date": "2026-12",
-     "close": 46.63
+     "close": 46.88
     }
    ],
    "stale": false,
-   "checked": "2026-12-30T01:47:07Z"
+   "checked": "2026-12-30T23:39:21Z"
   },
   {
    "country": "France",
    "ticker": "EWQ",
    "name": "iShares MSCI France ETF",
-   "price": 42.18,
-   "prev_close": 42.37,
-   "as_of": "2026-12-29T21:00:00Z",
+   "price": 41.93,
+   "prev_close": 42.18,
+   "as_of": "2026-12-30T21:00:00Z",
    "currency": "USD",
    "spark": [
     {
@@ -1241,6 +1273,14 @@
     {
      "t": "2026-12-28T14:30:00Z",
      "c": 42.41
+    },
+    {
+     "t": "2026-12-29T14:30:00Z",
+     "c": 42.18
+    },
+    {
+     "t": "2026-12-30T14:30:00Z",
+     "c": 41.93
     }
    ],
    "source": "Yahoo Finance",
@@ -1435,19 +1475,19 @@
     },
     {
      "date": "2026-12",
-     "close": 42.18
+     "close": 41.93
     }
    ],
    "stale": false,
-   "checked": "2026-12-30T01:47:07Z"
+   "checked": "2026-12-30T23:39:21Z"
   },
   {
    "country": "Japan",
    "ticker": "EWJ",
    "name": "iShares MSCI Japan ETF",
-   "price": 89.66,
-   "prev_close": 89.07,
-   "as_of": "2026-12-29T21:00:00Z",
+   "price": 89.78,
+   "prev_close": 89.66,
+   "as_of": "2026-12-30T21:00:00Z",
    "currency": "USD",
    "spark": [
     {
@@ -1529,6 +1569,14 @@
     {
      "t": "2026-12-28T14:30:00Z",
      "c": 89.5
+    },
+    {
+     "t": "2026-12-29T14:30:00Z",
+     "c": 89.66
+    },
+    {
+     "t": "2026-12-30T14:30:00Z",
+     "c": 89.78
     }
    ],
    "source": "Yahoo Finance",
@@ -1723,11 +1771,11 @@
     },
     {
      "date": "2026-12",
-     "close": 89.66
+     "close": 89.78
     }
    ],
    "stale": false,
-   "checked": "2026-12-30T01:47:07Z"
+   "checked": "2026-12-30T23:39:21Z"
   }
  ]
 }
